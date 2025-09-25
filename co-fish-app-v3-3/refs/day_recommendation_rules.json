@@ -1,0 +1,52 @@
+{
+  "generated_at": "2025-09-25T04:25:47.962011Z",
+  "timezone": "America/Denver",
+  "lookahead_days": 14,
+  "inputs": {
+    "flow_source": "usgs",
+    "weather_source": "open-meteo",
+    "crowd_model_file": "crowd_model.json",
+    "flows_by_season_file": "flows_by_season.json",
+    "scoring_config_file": "scoring_config.json",
+    "hatch_calendar_file": "hatch_calendar.json"
+  },
+  "weights": {
+    "fishability": 0.65,
+    "crowd_relief": 0.2,
+    "wind_sensitivity": 0.1,
+    "precip_sensitivity": 0.05
+  },
+  "daytime_windows": {
+    "early": [
+      6,
+      11
+    ],
+    "mid": [
+      11,
+      16
+    ],
+    "late": [
+      16,
+      20
+    ]
+  },
+  "thresholds": {
+    "wind_ok_mph": 12,
+    "wind_borderline_mph": 18,
+    "precip_ok_pct": 30,
+    "precip_borderline_pct": 50,
+    "min_temp_f": 25
+  },
+  "tiebreakers": {
+    "prefer_weekday": true,
+    "prefer_cloud_for_bwos": true,
+    "prefer_lower_wind": true,
+    "prefer_fewer_miles": true
+  },
+  "advice_templates": {
+    "go_now": "Conditions are lining up: flows in the sweet spot, manageable wind, and hatches likely. If you can swing it, go {day_name} {window}.",
+    "go_soon": "Solid window coming: {day_name} looks best with {reason}. Aim for the {window} shift.",
+    "wait_for_day": "Crowds/weather are rough in the next couple days. {day_name} improves with {reason}; hold out if you can."
+  },
+  "ensure_two_weekends": true
+}

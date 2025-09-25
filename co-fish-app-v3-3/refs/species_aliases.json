@@ -1,0 +1,69 @@
+{
+  "generated_at": "2025-09-25T04:24:33.015828Z",
+  "aliases": {
+    "Brown Trout": [
+      "brown",
+      "brownie",
+      "brn trout",
+      "salmo trutta"
+    ],
+    "Rainbow Trout": [
+      "rainbow",
+      "bow",
+      "rb trout",
+      "oncorhynchus mykiss"
+    ],
+    "Cutthroat Trout": [
+      "cutthroat",
+      "cuttie",
+      "ct",
+      "oncorhynchus clarkii"
+    ],
+    "Brook Trout": [
+      "brook",
+      "brookie",
+      "char",
+      "salvelinus fontinalis"
+    ],
+    "Lake Trout": [
+      "lake trout",
+      "mackinaw",
+      "laker",
+      "salvelinus namaycush"
+    ],
+    "Mountain Whitefish": [
+      "whitefish",
+      "whitie",
+      "prosopium williamsoni"
+    ],
+    "Kokanee Salmon": [
+      "kokanee",
+      "kok",
+      "sockeye (landlocked)",
+      "oncorhynchus nerka"
+    ],
+    "Arctic Grayling": [
+      "grayling",
+      "thymallus arcticus"
+    ],
+    "Carp": [
+      "common carp",
+      "mirror carp",
+      "cyprinus carpio"
+    ],
+    "Northern Pike": [
+      "pike",
+      "esox lucius"
+    ],
+    "Smallmouth Bass": [
+      "smallmouth",
+      "sm bass",
+      "micropterus dolomieu"
+    ],
+    "Largemouth Bass": [
+      "largemouth",
+      "lm bass",
+      "micropterus salmoides"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "generated_at": "2025-09-25T04:22:43.722506Z",
+  "version": "1.0.0",
+  "timezone": "America/Denver",
+  "weights": {
+    "flows": 0.45,
+    "weather": 0.2,
+    "hatch": 0.15,
+    "crowd": 0.15,
+    "special": 0.05
+  },
+  "flow_scoring": {
+    "in_band_mid": 10.0,
+    "in_band_edge": 8.0,
+    "below_min": 2.0,
+    "above_caution": 3.0,
+    "taper_function": "cosine",
+    "stillwater_default": 7.0
+  },
+  "weather_factors": {
+    "cloudy_bwo_bonus": 0.5,
+    "wind_penalty_threshold_mph": 18,
+    "wind_penalty_per_5mph": 0.5,
+    "precip_penalty_threshold_pct": 50,
+    "precip_penalty": 0.75
+  },
+  "hatch_alignment": {
+    "match_bonus": 0.4,
+    "max_bonus_points": 1.0
+  },
+  "crowd_adjustment": {
+    "max_penalty_fraction": 0.2,
+    "after_work_hours_local": [
+      15,
+      19
+    ]
+  },
+  "special_conditions": {
+    "recent_stocking_days": 10,
+    "stocking_bonus_points": 0.5,
+    "rare_window_points": 1.0
+  },
+  "output": {
+    "clamp_min": 0.0,
+    "clamp_max": 10.0,
+    "round_to": 1
+  }
+}

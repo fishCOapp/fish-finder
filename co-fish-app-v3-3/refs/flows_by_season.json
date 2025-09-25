@@ -1,0 +1,1822 @@
+{
+  "generated_at": "2025-09-25T04:12:58.720869Z",
+  "unit": "cfs",
+  "flows": [
+    {
+      "water_id": "south_platte_deckers",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 75,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 600
+        },
+        "feb": {
+          "min": 75,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 600
+        },
+        "mar": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 550
+        },
+        "apr": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 550
+        },
+        "may": {
+          "min": 120,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 600
+        },
+        "jun": {
+          "min": 120,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 600
+        },
+        "jul": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "aug": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "sep": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "oct": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 550
+        },
+        "nov": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 550
+        },
+        "dec": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 400,
+          "caution_high": 550
+        }
+      },
+      "notes": "Deckers fishes best ~150\u2013350 cfs; <100 cfs = spooky/pressure, >500 cfs = pushy wading; dam releases can spike.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "cheesman_canyon",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 70,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 550
+        },
+        "feb": {
+          "min": 70,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 550
+        },
+        "mar": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "apr": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "may": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 300,
+          "caution_high": 500
+        },
+        "jun": {
+          "min": 100,
+          "ideal_low": 150,
+          "ideal_high": 300,
+          "caution_high": 500
+        },
+        "jul": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "aug": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "sep": {
+          "min": 90,
+          "ideal_low": 150,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "oct": {
+          "min": 80,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "nov": {
+          "min": 80,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "dec": {
+          "min": 80,
+          "ideal_low": 150,
+          "ideal_high": 350,
+          "caution_high": 500
+        }
+      },
+      "notes": "Cheesman ideal ~150\u2013300 cfs; <100 stealthy and technical; >450\u2013500 tough crossings.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "eleven_mile_canyon",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "feb": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "mar": {
+          "min": 80,
+          "ideal_low": 120,
+          "ideal_high": 300,
+          "caution_high": 400
+        },
+        "apr": {
+          "min": 80,
+          "ideal_low": 120,
+          "ideal_high": 300,
+          "caution_high": 400
+        },
+        "may": {
+          "min": 90,
+          "ideal_low": 120,
+          "ideal_high": 280,
+          "caution_high": 400
+        },
+        "jun": {
+          "min": 90,
+          "ideal_low": 120,
+          "ideal_high": 280,
+          "caution_high": 400
+        },
+        "jul": {
+          "min": 90,
+          "ideal_low": 120,
+          "ideal_high": 280,
+          "caution_high": 400
+        },
+        "aug": {
+          "min": 90,
+          "ideal_low": 120,
+          "ideal_high": 280,
+          "caution_high": 400
+        },
+        "sep": {
+          "min": 90,
+          "ideal_low": 120,
+          "ideal_high": 280,
+          "caution_high": 400
+        },
+        "oct": {
+          "min": 70,
+          "ideal_low": 120,
+          "ideal_high": 300,
+          "caution_high": 400
+        },
+        "nov": {
+          "min": 70,
+          "ideal_low": 120,
+          "ideal_high": 300,
+          "caution_high": 400
+        },
+        "dec": {
+          "min": 70,
+          "ideal_low": 120,
+          "ideal_high": 300,
+          "caution_high": 400
+        }
+      },
+      "notes": "Roadside tailwater; ~120\u2013280 cfs is comfy; <80 skinny, >350\u2013400 pushy.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "dream_stream",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "feb": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "mar": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "apr": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "may": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "jun": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "jul": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "aug": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "sep": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "oct": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 280
+        },
+        "nov": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 280
+        },
+        "dec": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 280
+        }
+      },
+      "notes": "Open meadow; wind-exposed. ~80\u2013180 cfs fishes well; eggs/leeches during runs; >250 becomes pushy.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "bear_creek_morrison",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 15,
+          "ideal_low": 30,
+          "ideal_high": 80,
+          "caution_high": 150
+        },
+        "feb": {
+          "min": 15,
+          "ideal_low": 30,
+          "ideal_high": 80,
+          "caution_high": 150
+        },
+        "mar": {
+          "min": 20,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 160
+        },
+        "apr": {
+          "min": 20,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 160
+        },
+        "may": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 100,
+          "caution_high": 180
+        },
+        "jun": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 100,
+          "caution_high": 180
+        },
+        "jul": {
+          "min": 20,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        },
+        "aug": {
+          "min": 20,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        },
+        "sep": {
+          "min": 20,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        },
+        "oct": {
+          "min": 18,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        },
+        "nov": {
+          "min": 18,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        },
+        "dec": {
+          "min": 18,
+          "ideal_low": 35,
+          "ideal_high": 90,
+          "caution_high": 150
+        }
+      },
+      "notes": "Pockety freestone; 35\u201390 cfs sweet; <20 low/clear, >150 swift/dirty in runoff.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "clear_creek_i70",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 35,
+          "ideal_low": 75,
+          "ideal_high": 180,
+          "caution_high": 350
+        },
+        "feb": {
+          "min": 35,
+          "ideal_low": 75,
+          "ideal_high": 180,
+          "caution_high": 350
+        },
+        "mar": {
+          "min": 40,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 380
+        },
+        "apr": {
+          "min": 40,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 380
+        },
+        "may": {
+          "min": 50,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 450
+        },
+        "jun": {
+          "min": 50,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 450
+        },
+        "jul": {
+          "min": 40,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "aug": {
+          "min": 40,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "sep": {
+          "min": 40,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "oct": {
+          "min": 40,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 350
+        },
+        "nov": {
+          "min": 40,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 350
+        },
+        "dec": {
+          "min": 40,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 350
+        }
+      },
+      "notes": "Highly accessibile; ideal ~90\u2013220 cfs; runoff >350\u2013400 often off-color.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "south_boulder_creek_gross",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 20,
+          "ideal_low": 30,
+          "ideal_high": 100,
+          "caution_high": 180
+        },
+        "feb": {
+          "min": 20,
+          "ideal_low": 30,
+          "ideal_high": 100,
+          "caution_high": 180
+        },
+        "mar": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 200
+        },
+        "apr": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 200
+        },
+        "may": {
+          "min": 30,
+          "ideal_low": 50,
+          "ideal_high": 130,
+          "caution_high": 220
+        },
+        "jun": {
+          "min": 30,
+          "ideal_low": 50,
+          "ideal_high": 130,
+          "caution_high": 220
+        },
+        "jul": {
+          "min": 30,
+          "ideal_low": 50,
+          "ideal_high": 130,
+          "caution_high": 220
+        },
+        "aug": {
+          "min": 30,
+          "ideal_low": 50,
+          "ideal_high": 130,
+          "caution_high": 220
+        },
+        "sep": {
+          "min": 30,
+          "ideal_low": 50,
+          "ideal_high": 130,
+          "caution_high": 220
+        },
+        "oct": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 200
+        },
+        "nov": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 200
+        },
+        "dec": {
+          "min": 25,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 200
+        }
+      },
+      "notes": "Release-driven tailwater; check release schedule. 40\u2013120 cfs comfy.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "boulder_creek",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 20,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 220
+        },
+        "feb": {
+          "min": 20,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 220
+        },
+        "mar": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 150,
+          "caution_high": 250
+        },
+        "apr": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 150,
+          "caution_high": 250
+        },
+        "may": {
+          "min": 30,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "jun": {
+          "min": 30,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "jul": {
+          "min": 30,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "aug": {
+          "min": 30,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "sep": {
+          "min": 30,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "oct": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 150,
+          "caution_high": 250
+        },
+        "nov": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 150,
+          "caution_high": 250
+        },
+        "dec": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 150,
+          "caution_high": 250
+        }
+      },
+      "notes": "Urban access; 50\u2013150 cfs sweet; watch clarity during storms/runoff.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "st_vrain_lyons",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 20,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 220
+        },
+        "feb": {
+          "min": 20,
+          "ideal_low": 40,
+          "ideal_high": 120,
+          "caution_high": 220
+        },
+        "mar": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 140,
+          "caution_high": 240
+        },
+        "apr": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 140,
+          "caution_high": 240
+        },
+        "may": {
+          "min": 30,
+          "ideal_low": 55,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "jun": {
+          "min": 30,
+          "ideal_low": 55,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "jul": {
+          "min": 30,
+          "ideal_low": 55,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "aug": {
+          "min": 30,
+          "ideal_low": 55,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "sep": {
+          "min": 30,
+          "ideal_low": 55,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "oct": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 140,
+          "caution_high": 240
+        },
+        "nov": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 140,
+          "caution_high": 240
+        },
+        "dec": {
+          "min": 25,
+          "ideal_low": 50,
+          "ideal_high": 140,
+          "caution_high": 240
+        }
+      },
+      "notes": "Multiple forks with varied releases; 50\u2013140 cfs is comfortable in most sections.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "big_thompson_olympus",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "feb": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 160,
+          "caution_high": 260
+        },
+        "mar": {
+          "min": 45,
+          "ideal_low": 70,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "apr": {
+          "min": 45,
+          "ideal_low": 70,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "may": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "jun": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "jul": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "aug": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "sep": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 300
+        },
+        "oct": {
+          "min": 45,
+          "ideal_low": 70,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "nov": {
+          "min": 45,
+          "ideal_low": 70,
+          "ideal_high": 180,
+          "caution_high": 280
+        },
+        "dec": {
+          "min": 45,
+          "ideal_low": 70,
+          "ideal_high": 180,
+          "caution_high": 280
+        }
+      },
+      "notes": "Tailwater; 70\u2013180 cfs fishes well; spikes >250 can be pushy.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "blue_river_silverthorne",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "feb": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 300,
+          "caution_high": 450
+        },
+        "mar": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 320,
+          "caution_high": 500
+        },
+        "apr": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 320,
+          "caution_high": 500
+        },
+        "may": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "jun": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "jul": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "aug": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "sep": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 350,
+          "caution_high": 500
+        },
+        "oct": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 320,
+          "caution_high": 500
+        },
+        "nov": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 320,
+          "caution_high": 500
+        },
+        "dec": {
+          "min": 60,
+          "ideal_low": 90,
+          "ideal_high": 320,
+          "caution_high": 500
+        }
+      },
+      "notes": "Town tailwater with mysis. 90\u2013320 cfs sweet; mysis effective on spikes; >450 tough.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "williams_fork_parshall",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "feb": {
+          "min": 40,
+          "ideal_low": 60,
+          "ideal_high": 180,
+          "caution_high": 300
+        },
+        "mar": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 320
+        },
+        "apr": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 320
+        },
+        "may": {
+          "min": 55,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "jun": {
+          "min": 55,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "jul": {
+          "min": 55,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "aug": {
+          "min": 55,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "sep": {
+          "min": 55,
+          "ideal_low": 90,
+          "ideal_high": 220,
+          "caution_high": 350
+        },
+        "oct": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 320
+        },
+        "nov": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 320
+        },
+        "dec": {
+          "min": 50,
+          "ideal_low": 80,
+          "ideal_high": 200,
+          "caution_high": 320
+        }
+      },
+      "notes": "Release-driven; 80\u2013200 cfs money; >300 pushy; keep an eye on clarity.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports linked in shops_index.json for updated guidance."
+      }
+    },
+    {
+      "water_id": "eleven_mile_reservoir",
+      "model": "stillwater",
+      "bands": null,
+      "notes": "Stillwater: track water temp/ice, wind, clarity; flows N/A. Use chironomid/leeches/scuds seasonal patterns; add lake-level/ice fields later.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports and reservoir updates for ice-off and lake levels."
+      }
+    },
+    {
+      "water_id": "spinney_reservoir",
+      "model": "stillwater",
+      "bands": null,
+      "notes": "Stillwater: prime after ice-off; mid\u201150s\u00b0F+ chironomids; watch wind. Use chironomid/leeches/scuds seasonal patterns; add lake-level/ice fields later.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports and reservoir updates for ice-off and lake levels."
+      }
+    },
+    {
+      "water_id": "antero_reservoir",
+      "model": "stillwater",
+      "bands": null,
+      "notes": "Stillwater: shallow\u2014great early; algae late summer can affect clarity. Use chironomid/leeches/scuds seasonal patterns; add lake-level/ice fields later.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check local shop reports and reservoir updates for ice-off and lake levels."
+      }
+    },
+    {
+      "water_id": "colorado_river_pumphouse",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "feb": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "mar": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "apr": {
+          "min": 500,
+          "ideal_low": 700,
+          "ideal_high": 1200,
+          "caution_high": 3000
+        },
+        "may": {
+          "min": 500,
+          "ideal_low": 700,
+          "ideal_high": 1200,
+          "caution_high": 3000
+        },
+        "jun": {
+          "min": 500,
+          "ideal_low": 700,
+          "ideal_high": 1200,
+          "caution_high": 3000
+        },
+        "jul": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "aug": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "sep": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "oct": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "nov": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        },
+        "dec": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1200,
+          "caution_high": 2500
+        }
+      },
+      "notes": "Wade anglers prefer ~600\u20131200 cfs. Above ~2000 becomes pushy for wading; clarity governs.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Check Cutthroat/Minturn/VVA/Blue Quill reports for updated bands."
+      }
+    },
+    {
+      "water_id": "colorado_river_glenwood",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        },
+        "feb": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        },
+        "mar": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        },
+        "apr": {
+          "min": 800,
+          "ideal_low": 1000,
+          "ideal_high": 2200,
+          "caution_high": 5000
+        },
+        "may": {
+          "min": 800,
+          "ideal_low": 1000,
+          "ideal_high": 2200,
+          "caution_high": 5000
+        },
+        "jun": {
+          "min": 800,
+          "ideal_low": 1000,
+          "ideal_high": 2200,
+          "caution_high": 5000
+        },
+        "jul": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2200,
+          "caution_high": 4500
+        },
+        "aug": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2200,
+          "caution_high": 4500
+        },
+        "sep": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2200,
+          "caution_high": 4500
+        },
+        "oct": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        },
+        "nov": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        },
+        "dec": {
+          "min": 700,
+          "ideal_low": 900,
+          "ideal_high": 2000,
+          "caution_high": 4000
+        }
+      },
+      "notes": "Big water; boats extend fishability. Clarity swings with storms; 900\u20132200 cfs a good working range.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Roaring Fork Anglers / Taylor Creek / Frying Pan Anglers."
+      }
+    },
+    {
+      "water_id": "eagle_river_edwards",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        },
+        "feb": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        },
+        "mar": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        },
+        "apr": {
+          "min": 120,
+          "ideal_low": 220,
+          "ideal_high": 700,
+          "caution_high": 1400
+        },
+        "may": {
+          "min": 120,
+          "ideal_low": 220,
+          "ideal_high": 700,
+          "caution_high": 1400
+        },
+        "jun": {
+          "min": 120,
+          "ideal_low": 220,
+          "ideal_high": 700,
+          "caution_high": 1400
+        },
+        "jul": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 600,
+          "caution_high": 1200
+        },
+        "aug": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 600,
+          "caution_high": 1200
+        },
+        "sep": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 600,
+          "caution_high": 1200
+        },
+        "oct": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        },
+        "nov": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        },
+        "dec": {
+          "min": 100,
+          "ideal_low": 200,
+          "ideal_high": 700,
+          "caution_high": 1200
+        }
+      },
+      "notes": "Freestone hydrograph; 200\u2013600/700 cfs fishes well depending on section; runoff pushes >1200.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Minturn / VVA / Cutthroat for seasonal updates."
+      }
+    },
+    {
+      "water_id": "roaring_fork_midvalley",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        },
+        "feb": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        },
+        "mar": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        },
+        "apr": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1600,
+          "caution_high": 3500
+        },
+        "may": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1600,
+          "caution_high": 3500
+        },
+        "jun": {
+          "min": 400,
+          "ideal_low": 600,
+          "ideal_high": 1600,
+          "caution_high": 3500
+        },
+        "jul": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1400,
+          "caution_high": 3000
+        },
+        "aug": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1400,
+          "caution_high": 3000
+        },
+        "sep": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1400,
+          "caution_high": 3000
+        },
+        "oct": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        },
+        "nov": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        },
+        "dec": {
+          "min": 300,
+          "ideal_low": 500,
+          "ideal_high": 1500,
+          "caution_high": 3000
+        }
+      },
+      "notes": "Large freestone; drakes/PMDs in summer. Boats unlock more water; watch clarity.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Roaring Fork shops for current guidance."
+      }
+    },
+    {
+      "water_id": "fryingpan_tailwater",
+      "model": "cfs",
+      "bands": {
+        "jan": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "feb": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "mar": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "apr": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "may": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "jun": {
+          "min": 70,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "jul": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "aug": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "sep": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "oct": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "nov": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        },
+        "dec": {
+          "min": 60,
+          "ideal_low": 100,
+          "ideal_high": 250,
+          "caution_high": 400
+        }
+      },
+      "notes": "Technical tailwater. 100\u2013250 cfs is comfortable; mysis prevalent near dam.",
+      "annual_review": {
+        "month": "March",
+        "source_hint": "Taylor Creek / Frying Pan Anglers updates."
+      }
+    },
+    {
+      "water_id": "ark_bsc_cotopaxi",
+      "model": "cfs",
+      "bands": {
+        "jan": {"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+        "feb": {"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+        "mar": {"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1500},
+        "apr": {"min":250,"ideal_low":300,"ideal_high":800,"caution_high":1800},
+        "may": {"min":300,"ideal_low":400,"ideal_high":900,"caution_high":2200},
+        "jun": {"min":300,"ideal_low":400,"ideal_high":900,"caution_high":2200},
+        "jul": {"min":250,"ideal_low":350,"ideal_high":800,"caution_high":1800},
+        "aug": {"min":250,"ideal_low":350,"ideal_high":800,"caution_high":1500},
+        "sep": {"min":220,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+        "oct": {"min":220,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+        "nov": {"min":220,"ideal_low":280,"ideal_high":650,"caution_high":1000},
+        "dec": {"min":220,"ideal_low":280,"ideal_high":650,"caution_high":1000}
+      }
+    },
+    {
+      "water_id": "ark_bsc_texas_creek",
+      "model": "cfs",
+      "bands": { "jan":{"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+                 "feb":{"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+                 "mar":{"min":250,"ideal_low":300,"ideal_high":700,"caution_high":1500},
+                 "apr":{"min":250,"ideal_low":300,"ideal_high":800,"caution_high":1800},
+                 "may":{"min":300,"ideal_low":400,"ideal_high":900,"caution_high":2200},
+                 "jun":{"min":300,"ideal_low":400,"ideal_high":900,"caution_high":2200},
+                 "jul":{"min":250,"ideal_low":350,"ideal_high":800,"caution_high":1800},
+                 "aug":{"min":250,"ideal_low":350,"ideal_high":800,"caution_high":1500},
+                 "sep":{"min":220,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+                 "oct":{"min":220,"ideal_low":300,"ideal_high":700,"caution_high":1200},
+                 "nov":{"min":220,"ideal_low":280,"ideal_high":650,"caution_high":1000},
+                 "dec":{"min":220,"ideal_low":280,"ideal_high":650,"caution_high":1000} }
+    },
+    {
+      "water_id": "ark_salida_rincon",
+      "model": "cfs",
+      "bands": {
+        "jan":{"min":200,"ideal_low":250,"ideal_high":600,"caution_high":1000},
+        "feb":{"min":200,"ideal_low":250,"ideal_high":600,"caution_high":1000},
+        "mar":{"min":200,"ideal_low":250,"ideal_high":700,"caution_high":1100},
+        "apr":{"min":250,"ideal_low":300,"ideal_high":800,"caution_high":1500},
+        "may":{"min":300,"ideal_low":400,"ideal_high":900,"caution_high":2000},
+        "jun":{"min":250,"ideal_low":350,"ideal_high":900,"caution_high":2000},
+        "jul":{"min":200,"ideal_low":300,"ideal_high":800,"caution_high":1500},
+        "aug":{"min":200,"ideal_low":300,"ideal_high":800,"caution_high":1500},
+        "sep":{"min":180,"ideal_low":250,"ideal_high":700,"caution_high":1100},
+        "oct":{"min":180,"ideal_low":250,"ideal_high":700,"caution_high":1100},
+        "nov":{"min":180,"ideal_low":250,"ideal_high":650,"caution_high":1000},
+        "dec":{"min":180,"ideal_low":250,"ideal_high":650,"caution_high":1000}
+      }
+    },
+    {
+      "water_id": "deweese_reservoir",
+      "model": "stillwater",
+      "bands": null,
+      "notes": "Stillwater—temps and wind drive bite.",
+      "annual_review": {"month":"April","source_hint":"CPW/shops"}
+    },
+    {
+      "flows": [
+        {
+          "water_id": "poudre_lower_canyon",
+          "model": "cfs",
+          "bands": {
+            "jan": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "feb": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "mar": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "apr": {
+              "min": 100,
+              "ideal_low": 150,
+              "ideal_high": 500,
+              "caution_high": 900
+            },
+            "may": {
+              "min": 100,
+              "ideal_low": 150,
+              "ideal_high": 500,
+              "caution_high": 900
+            },
+            "jun": {
+              "min": 100,
+              "ideal_low": 150,
+              "ideal_high": 500,
+              "caution_high": 900
+            },
+            "jul": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "aug": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "sep": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "oct": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "nov": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            },
+            "dec": {
+              "min": 80,
+              "ideal_low": 120,
+              "ideal_high": 400,
+              "caution_high": 700
+            }
+          },
+          "notes": "Lower canyon roadside; clarity drives fishing; 120\u2013400 cfs sweet spot.",
+          "annual_review": {
+            "month": "March",
+            "source_hint": "St. Peter\u2019s reports."
+          }
+        },
+        {
+          "water_id": "poudre_upper",
+          "model": "cfs",
+          "bands": {
+            "jan": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "feb": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "mar": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "apr": {
+              "min": 50,
+              "ideal_low": 80,
+              "ideal_high": 220,
+              "caution_high": 380
+            },
+            "may": {
+              "min": 50,
+              "ideal_low": 80,
+              "ideal_high": 220,
+              "caution_high": 380
+            },
+            "jun": {
+              "min": 50,
+              "ideal_low": 80,
+              "ideal_high": 220,
+              "caution_high": 380
+            },
+            "jul": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "aug": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "sep": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "oct": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "nov": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            },
+            "dec": {
+              "min": 40,
+              "ideal_low": 70,
+              "ideal_high": 200,
+              "caution_high": 350
+            }
+          },
+          "notes": "Upper freestone; small pocket water; 70\u2013200 cfs fishes broadly.",
+          "annual_review": {
+            "month": "March",
+            "source_hint": "St. Peter\u2019s / USGS Rustic gauge."
+          }
+        },
+        {
+          "water_id": "joe_wright_creek",
+          "model": "cfs",
+          "bands": {
+            "jan": null,
+            "feb": null,
+            "mar": null,
+            "apr": null,
+            "may": null,
+            "jun": {
+              "min": 8,
+              "ideal_low": 15,
+              "ideal_high": 45,
+              "caution_high": 80
+            },
+            "jul": {
+              "min": 8,
+              "ideal_low": 15,
+              "ideal_high": 45,
+              "caution_high": 80
+            },
+            "aug": {
+              "min": 8,
+              "ideal_low": 15,
+              "ideal_high": 45,
+              "caution_high": 80
+            },
+            "sep": {
+              "min": 8,
+              "ideal_low": 15,
+              "ideal_high": 45,
+              "caution_high": 80
+            },
+            "oct": null,
+            "nov": null,
+            "dec": null
+          },
+          "notes": "Very small; summer-only windows; handle grayling gently.",
+          "annual_review": {
+            "month": "June",
+            "source_hint": "Local shop notes."
+          }
+        },
+        {
+          "water_id": "upper_big_thompson",
+          "model": "cfs",
+          "bands": {
+            "jan": null,
+            "feb": null,
+            "mar": null,
+            "apr": null,
+            "may": null,
+            "jun": {
+              "min": 10,
+              "ideal_low": 20,
+              "ideal_high": 80,
+              "caution_high": 140
+            },
+            "jul": {
+              "min": 10,
+              "ideal_low": 20,
+              "ideal_high": 80,
+              "caution_high": 140
+            },
+            "aug": {
+              "min": 10,
+              "ideal_low": 20,
+              "ideal_high": 80,
+              "caution_high": 140
+            },
+            "sep": {
+              "min": 10,
+              "ideal_low": 20,
+              "ideal_high": 80,
+              "caution_high": 140
+            },
+            "oct": null,
+            "nov": null,
+            "dec": null
+          },
+          "notes": "Small meadow & pocket water; 20\u201380 cfs fishes best.",
+          "annual_review": {
+            "month": "June",
+            "source_hint": "Boulder/Estes shop notes."
+          }
+        },
+        {
+          "water_id": "joe_wright_reservoir",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Alpine lake; ice-off timing, wind, and temps drive fishing.",
+          "annual_review": {
+            "month": "June",
+            "source_hint": "St. Peter\u2019s notes."
+          }
+        },
+        {
+          "water_id": "horsetooth_reservoir",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Warmwater fishery; temps, wind, and light levels matter.",
+          "annual_review": {
+            "month": "March",
+            "source_hint": "County & shop updates."
+          }
+        },
+        {
+          "water_id": "red_feather_parvin",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Chironomids/leeches/callibaetis; wind lanes and shelves.",
+          "annual_review": {
+            "month": "April",
+            "source_hint": "Shop & CPW notes."
+          }
+        },
+        {
+          "water_id": "red_feather_dowdy",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Chironomids/leeches/callibaetis; easy access popular.",
+          "annual_review": {
+            "month": "April",
+            "source_hint": "Shop & CPW notes."
+          }
+        },
+        {
+          "water_id": "red_feather_west",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Smaller; stealth helps; similar stillwater patterns.",
+          "annual_review": {
+            "month": "April",
+            "source_hint": "Shop notes."
+          }
+        },
+        {
+          "water_id": "red_feather_east",
+          "model": "stillwater",
+          "bands": null,
+          "notes": "Smaller; check access; similar stillwater patterns.",
+          "annual_review": {
+            "month": "April",
+            "source_hint": "Shop notes."
+          }
+        }
+      ]
+    }
+  ]
+}

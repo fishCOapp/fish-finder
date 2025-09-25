@@ -1,0 +1,9 @@
+{
+  "name": "CO Fishing Recommender",
+  "short_name": "CO Fish",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1727",
+  "theme_color": "#0b3d91",
+  "icons": []
+}

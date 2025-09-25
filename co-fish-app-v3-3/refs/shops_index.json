@@ -1,0 +1,128 @@
+{
+  "sources": [
+    {
+      "id": "st_peters_fly_shop",
+      "name": "St. Peter’s Fly Shop (Fort Collins)",
+      "website": "https://www.stpetes.com/",
+      "report_url": "https://www.stpetes.com/fishing-reports/",
+      "covers": [
+        "poudre_lower_canyon",
+        "poudre_upper",
+        "upper_big_thompson",
+        "joe_wright_creek",
+        "joe_wright_reservoir",
+        "rmnp_moraine_park",
+        "rmnp_glacier_creek",
+        "rmnp_fall_river",
+        "rmnp_high_lakes"
+      ],
+      "region": "Northern Front Range"
+    },
+    {
+      "id": "laughing_grizzly",
+      "name": "Laughing Grizzly Fly Shop (Longmont)",
+      "website": "https://www.laughinggrizzlyflyshop.com/",
+      "report_url": "https://www.laughinggrizzlyflyshop.com/fly-fishing-reports",
+      "covers": ["upper_big_thompson", "poudre_lower_canyon", "st_vrain_lyons", "boulder_creek"],
+      "region": "Northern Front Range"
+    },
+    {
+      "id": "rocky_mountain_anglers",
+      "name": "Rocky Mountain Anglers (Boulder)",
+      "website": "https://www.rockymtanglers.com/",
+      "report_url": "https://www.rockymtanglers.com/fishing-reports",
+      "covers": ["upper_big_thompson", "boulder_creek", "south_boulder_creek_gross", "rmnp_moraine_park", "rmnp_glacier_creek", "rmnp_fall_river"],
+      "region": "Northern Front Range"
+    },
+    {
+      "id": "front_range_anglers",
+      "name": "Front Range Anglers (Boulder)",
+      "website": "https://frontrangeanglers.com/",
+      "report_url": "https://frontrangeanglers.com/fishing-reports/",
+      "covers": ["upper_big_thompson", "boulder_creek", "south_boulder_creek_gross", "st_vrain_lyons", "rmnp_moraine_park"],
+      "region": "Northern Front Range"
+    },
+
+    {
+      "id": "trouts_denver",
+      "name": "Trouts Fly Fishing (Denver)",
+      "website": "https://troutsflyfishing.com/",
+      "report_url": "https://troutsflyfishing.com/a/info/resources/fishing-reports",
+      "covers": ["south_platte_deckers", "cheesman_canyon", "clear_creek_i70", "bear_creek_morrison", "south_boulder_creek_gross", "blue_river_silverthorne"],
+      "region": "Denver Metro"
+    },
+    {
+      "id": "trouts_frisco",
+      "name": "Trouts Fly Fishing (Frisco)",
+      "website": "https://troutsflyfishing.com/",
+      "report_url": "https://troutsflyfishing.com/a/info/resources/fishing-reports",
+      "covers": ["blue_river_silverthorne", "colorado_river_parshall", "eagle_river"],
+      "region": "Central Mountains"
+    },
+    {
+      "id": "blue_quill_anglers",
+      "name": "Blue Quill Anglers (Evergreen)",
+      "website": "https://bluequillangler.com/",
+      "report_url": "https://bluequillangler.com/fishing-reports/",
+      "covers": ["clear_creek_i70", "south_platte_deckers", "cheesman_canyon", "colorado_river_parshall", "south_boulder_creek_gross"],
+      "region": "Front Range Foothills"
+    },
+    {
+      "id": "minturn_anglers",
+      "name": "Minturn Anglers (Denver / Minturn)",
+      "website": "https://minturnanglers.com/",
+      "report_url": "https://minturnanglers.com/fishing-reports/",
+      "covers": ["south_platte_deckers", "blue_river_silverthorne", "eagle_river", "colorado_river_parshall"],
+      "region": "Denver + Vail Valley"
+    },
+    {
+      "id": "anglers_covey",
+      "name": "Angler’s Covey (Colorado Springs)",
+      "website": "https://anglerscovey.com/",
+      "report_url": "https://anglerscovey.com/fishing-reports/",
+      "covers": ["south_platte_deckers", "cheesman_canyon", "eleven_mile_canyon", "dream_stream"],
+      "region": "Front Range South"
+    },
+    {
+      "id": "golden_fly_shop",
+      "name": "Golden Fly Shop (Golden)",
+      "website": "https://goldenflyshop.com/",
+      "report_url": "https://goldenflyshop.com/fishing-reports/",
+      "covers": ["clear_creek_i70", "bear_creek_morrison", "south_platte_deckers"],
+      "region": "Front Range Foothills"
+    },
+    {
+      "id": "the_peak_fly_shop",
+      "name": "The Peak Fly Shop (Colorado Springs / Monument)",
+      "website": "https://thepeakflyshop.com/",
+      "report_url": "https://thepeakflyshop.com/fishing-reports/",
+      "covers": ["eleven_mile_canyon", "dream_stream", "eleven_mile_reservoir"],
+      "region": "Front Range South"
+    },
+
+    {
+      "id": "royal_gorge_anglers",
+      "name": "Royal Gorge Anglers (Cañon City)",
+      "website": "https://royalgorgeanglers.com/",
+      "report_url": "https://royalgorgeanglers.com/blogs/fishing-report",
+      "covers": ["ark_bsc_cotopaxi", "ark_bsc_texas_creek", "ark_salida_rincon", "deweese_reservoir"],
+      "region": "Upper Arkansas"
+    },
+    {
+      "id": "ark_anglers_salida",
+      "name": "ArkAnglers (Salida)",
+      "website": "https://www.arkanglers.com/",
+      "report_url": "https://www.arkanglers.com/fishing-report",
+      "covers": ["ark_salida_rincon", "ark_bsc_cotopaxi", "ark_bsc_texas_creek"],
+      "region": "Upper Arkansas"
+    },
+    {
+      "id": "ark_anglers_bv",
+      "name": "ArkAnglers (Buena Vista)",
+      "website": "https://www.arkanglers.com/",
+      "report_url": "https://www.arkanglers.com/fishing-report",
+      "covers": ["ark_salida_rincon"],
+      "region": "Upper Arkansas"
+    }
+  ]
+}

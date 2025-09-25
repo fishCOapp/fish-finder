@@ -1,0 +1,3739 @@
+{
+  "generated_at": "2025-09-25T04:06:33.538869Z",
+  "unit": "imperial",
+  "waters": [
+    {
+      "id": "south_platte_deckers",
+      "name": "South Platte \u2013 Deckers",
+      "type": "river",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Douglas/Jefferson",
+      "lat": 39.255,
+      "lng": -105.171,
+      "usgs_gages": [
+        "06700000",
+        "06700800"
+      ],
+      "shop_ids": [
+        "trouts_denver",
+        "golden_fly_shop",
+        "blue_quill_anglers",
+        "rocky_mountain_anglers",
+        "anglers_covey",
+        "the_peak_fly_shop"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mercury Midge #20\u201322",
+            "Top Secret Midge #20\u201322",
+            "RS2 (gray/olive) #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "WD-40 (brown/black) #18\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa black/cream #20\u201322",
+            "Baetis emerger #18\u201320",
+            "Slim tungsten nymph #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper (Amy\u2019s Ant/Chubby) #10\u201312 + Perdigon dropper #18\u201320",
+            "Pats Rubber Legs #8\u201310 (where stones)"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper (#10\u201312 + #18\u201320 PT/Perdigon)",
+            "Attractor nymph #16\u201318"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Barr Emerger BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Thin Mint Bugger #6\u20138",
+            "Sculpzilla (olive) #6"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Midge larva #20\u201322",
+            "Small streamer/sculpin #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Chocolate Foam Wing Emerger #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Gnat/dry midge #20\u201322",
+            "Slim tungsten midge #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Nymph midge/BWO in soft seams; sight-fish in clear runs; 6x tippet.",
+        "summer": "Dry-dropper with caddis/terrestrials; target shaded pocket water; evenings can have caddis pops.",
+        "fall": "Cloud cover favors BWOs; swing small streamers morning/evening.",
+        "winter": "Tiny midges deep under an indicator; focus on slower wintering holes."
+      },
+      "notes": "Popular on weekends; icy mornings in deep winter."
+    },
+    {
+      "id": "cheesman_canyon",
+      "name": "South Platte \u2013 Cheesman Canyon",
+      "type": "river",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Douglas",
+      "lat": 39.283,
+      "lng": -105.261,
+      "usgs_gages": [
+        "06700000"
+      ],
+      "shop_ids": [
+        "trouts_denver",
+        "blue_quill_anglers",
+        "anglers_covey"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mercury Midge #20\u201322",
+            "Top Secret Midge #20\u201322",
+            "RS2 (gray/olive) #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "WD-40 (brown/black) #18\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa black/cream #20\u201322",
+            "Baetis emerger #18\u201320",
+            "Slim tungsten nymph #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper (Amy\u2019s Ant/Chubby) #10\u201312 + Perdigon dropper #18\u201320",
+            "Pats Rubber Legs #8\u201310 (where stones)"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper (#10\u201312 + #18\u201320 PT/Perdigon)",
+            "Attractor nymph #16\u201318"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Barr Emerger BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Thin Mint Bugger #6\u20138",
+            "Sculpzilla (olive) #6"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Midge larva #20\u201322",
+            "Small streamer/sculpin #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Chocolate Foam Wing Emerger #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Gnat/dry midge #20\u201322",
+            "Slim tungsten midge #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Stealth and long leaders; pick pockets behind boulders with tiny emergers.",
+        "summer": "Hopper-dropper along canyon edges; caddis at dusk; keep presentations drag-free.",
+        "fall": "BWOs on cloudy afternoons; light streamers in deeper slots.",
+        "winter": "Mid-day midge windows; fish slower tailouts; 6\u20137x."
+      },
+      "notes": "Rugged approach; plan for limited cell service."
+    },
+    {
+      "id": "eleven_mile_canyon",
+      "name": "South Platte \u2013 Eleven Mile Canyon",
+      "type": "river",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Park",
+      "lat": 38.937,
+      "lng": -104.997,
+      "usgs_gages": [
+        "06696000"
+      ],
+      "shop_ids": [
+        "anglers_covey",
+        "the_peak_fly_shop",
+        "trouts_denver"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mercury Midge #20\u201322",
+            "Top Secret Midge #20\u201322",
+            "RS2 (gray/olive) #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "WD-40 (brown/black) #18\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa black/cream #20\u201322",
+            "Baetis emerger #18\u201320",
+            "Slim tungsten nymph #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper (Amy\u2019s Ant/Chubby) #10\u201312 + Perdigon dropper #18\u201320",
+            "Pats Rubber Legs #8\u201310 (where stones)"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper (#10\u201312 + #18\u201320 PT/Perdigon)",
+            "Attractor nymph #16\u201318"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Barr Emerger BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Thin Mint Bugger #6\u20138",
+            "Sculpzilla (olive) #6"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Midge larva #20\u201322",
+            "Small streamer/sculpin #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Chocolate Foam Wing Emerger #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Gnat/dry midge #20\u201322",
+            "Slim tungsten midge #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Midges/BWOs subsurface; target sunlit slots as days warm.",
+        "summer": "Caddis/dry-dropper; prospect riffles and pocket water.",
+        "fall": "BWOs and small streamers; overcast days shine.",
+        "winter": "Tiny midge nymphs; slow drifts near deep seams."
+      },
+      "notes": "Roadside pull-offs; can be windy in canyon."
+    },
+    {
+      "id": "dream_stream",
+      "name": "South Platte \u2013 Charlie Meyers SWA (Dream Stream)",
+      "type": "river",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Park",
+      "lat": 38.994,
+      "lng": -105.609,
+      "usgs_gages": [],
+      "shop_ids": [
+        "anglers_covey",
+        "the_peak_fly_shop",
+        "trouts_denver"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout",
+        "Cutthroat Trout (seasonal)"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Egg patterns #12\u201316",
+            "Midge larva/pupa #20\u201322",
+            "RS2 #18\u201320",
+            "Leech (pine squirrel) #8\u201310"
+          ],
+          "generic": [
+            "Eggs #12\u201316",
+            "Midges #20\u201322",
+            "Small mayfly emergers #18\u201320",
+            "Small leeches #8\u201310"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Hopper-dropper (Amy\u2019s/Chubby #10\u201312 + PT/Perdigon #18\u201320)",
+            "PMD Sparkle Dun #16\u201318",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Hopper-dropper",
+            "PMD dry #16\u201318",
+            "Foam terrestrials #12\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Baetis nymph #18\u201320",
+            "Streamer (Thin Mint/Goldie) #6\u20138",
+            "Eggs #12\u201316"
+          ],
+          "generic": [
+            "BWO dries/emers #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Light streamers #6\u20138",
+            "Eggs #12\u201316"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Midge larva/pupa #20\u201324",
+            "RS2 #20\u201322",
+            "Leech #8\u201310"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Small emergers #20\u201322",
+            "Small leeches #8\u201310"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Migratory fish windows; eggs + leeches + midges.",
+        "summer": "Cover water with hopper-dropper; sight-fish to cruising trout.",
+        "fall": "Cloud-driven BWO hatches; swing/strip small streamers.",
+        "winter": "Slow presentations; concentrate on deeper bends."
+      },
+      "notes": "Open meadow; very wind-exposed; popular during runs."
+    },
+    {
+      "id": "bear_creek_morrison",
+      "name": "Bear Creek \u2013 Morrison",
+      "type": "creek",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Jefferson",
+      "lat": 39.654,
+      "lng": -105.19,
+      "usgs_gages": [
+        "06710605"
+      ],
+      "shop_ids": [
+        "golden_fly_shop",
+        "trouts_denver"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Nymph stone/mayfly in deeper pockets; stealth is key.",
+        "summer": "Dry-dropper all day; terrestrials mid-day near banks.",
+        "fall": "BWO afternoons; small streamers in pools.",
+        "winter": "Sunny mid-day midge nymphing in slow water."
+      },
+      "notes": "Pocket water; sensitive to flows\u2014watch cfs spikes."
+    },
+    {
+      "id": "clear_creek_i70",
+      "name": "Clear Creek \u2013 Golden to I\u201170 corridor",
+      "type": "creek",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Jefferson/Clear Creek",
+      "lat": 39.755,
+      "lng": -105.221,
+      "usgs_gages": [
+        "06719505"
+      ],
+      "shop_ids": [
+        "golden_fly_shop",
+        "trouts_denver"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Stones + PTs in buckets; target softer edges at runoff.",
+        "summer": "Hopper-dropper in riffles; caddis evenings.",
+        "fall": "BWO nymphs/emers; small streamers on cloudy days.",
+        "winter": "Midge nymphing in slower slots; fish mid-day."
+      },
+      "notes": "Highly accessible; flows govern clarity; whitewater users in summer."
+    },
+    {
+      "id": "south_boulder_creek_gross",
+      "name": "South Boulder Creek \u2013 below Gross",
+      "type": "creek",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Boulder",
+      "lat": 39.95,
+      "lng": -105.355,
+      "usgs_gages": [],
+      "shop_ids": [
+        "golden_fly_shop",
+        "rocky_mountain_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Baetis/midge nymphing; careful wading at release bumps.",
+        "summer": "Dry-dropper through riffle seams; terrestrials mid-day.",
+        "fall": "BWOs on overcast; downsized nymphs.",
+        "winter": "Mid-day midge bite in soft runs."
+      },
+      "notes": "Flow changes from dam releases; check schedule/flows."
+    },
+    {
+      "id": "boulder_creek",
+      "name": "Boulder Creek \u2013 canyon & town",
+      "type": "creek",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Boulder",
+      "lat": 40.016,
+      "lng": -105.292,
+      "usgs_gages": [],
+      "shop_ids": [
+        "rocky_mountain_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Stones + PTs in canyon pockets; BWOs on cloudy days.",
+        "summer": "Terrestrial dry-dropper; evening caddis in town.",
+        "fall": "BWO nymph/emerger; small streamers at first/last light.",
+        "winter": "Midge nymphing; seek slower winter water."
+      },
+      "notes": "Urban stretches get busy; great after-work fishery."
+    },
+    {
+      "id": "st_vrain_lyons",
+      "name": "St. Vrain Creek \u2013 Lyons forks",
+      "type": "creek",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Boulder",
+      "lat": 40.224,
+      "lng": -105.271,
+      "usgs_gages": [],
+      "shop_ids": [
+        "laughing_grizzly",
+        "rocky_mountain_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout",
+        "Brook Trout (upper)",
+        "Cutthroat (upper)"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "PTs/Prince in pools; BWOs on overcast.",
+        "summer": "Dry-dropper; ants/beetles near willows.",
+        "fall": "BWOs in afternoons; pocketwater streamers.",
+        "winter": "Mid-day midge nymphs in deeper holes."
+      },
+      "notes": "Multiple forks; flows vary by fork and release."
+    },
+    {
+      "id": "big_thompson_olympus",
+      "name": "Big Thompson \u2013 below Olympus Dam",
+      "type": "river",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Larimer",
+      "lat": 40.422,
+      "lng": -105.533,
+      "usgs_gages": [
+        "06733000"
+      ],
+      "shop_ids": [
+        "st_peters_fly_shop",
+        "laughing_grizzly"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mercury Midge #20\u201322",
+            "Top Secret Midge #20\u201322",
+            "RS2 (gray/olive) #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "WD-40 (brown/black) #18\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa black/cream #20\u201322",
+            "Baetis emerger #18\u201320",
+            "Slim tungsten nymph #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper (Amy\u2019s Ant/Chubby) #10\u201312 + Perdigon dropper #18\u201320",
+            "Pats Rubber Legs #8\u201310 (where stones)"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper (#10\u201312 + #18\u201320 PT/Perdigon)",
+            "Attractor nymph #16\u201318"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Barr Emerger BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Thin Mint Bugger #6\u20138",
+            "Sculpzilla (olive) #6"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Midge larva #20\u201322",
+            "Small streamer/sculpin #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Chocolate Foam Wing Emerger #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Gnat/dry midge #20\u201322",
+            "Slim tungsten midge #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Midge/Baetis nymph rigs; sight-fish calm slots.",
+        "summer": "Dry-dropper in riffles; caddis evenings.",
+        "fall": "BWOs on cloudy afternoons; small streamers.",
+        "winter": "Tiny midges in deeper holding water."
+      },
+      "notes": "Canyon winds; watch road pull-off safety."
+    },
+    {
+      "id": "eleven_mile_reservoir",
+      "name": "Eleven Mile Reservoir",
+      "type": "lake",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Park",
+      "lat": 38.94,
+      "lng": -105.476,
+      "usgs_gages": [],
+      "shop_ids": [
+        "anglers_covey",
+        "the_peak_fly_shop"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout",
+        "Cutbow",
+        "Northern Pike",
+        "Kokanee Salmon (seasonal)"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches #8\u201312",
+            "Chironomids #12\u201316",
+            "Damsels #10\u201314",
+            "Scuds #12\u201316"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches",
+            "Chironomids (deeper mid-day)",
+            "Damsels near weeds"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches",
+            "Scuds",
+            "Chironomids (late)",
+            "Buggers"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Ice edge leeches",
+            "Slow scuds",
+            "Suspended chironomids"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Chironomids and leeches on the edges; pike with large streamers in bays.",
+        "summer": "Deeper mid-day with chironomids; early/late leeches; pike along weed lines.",
+        "fall": "Leeches/scuds; cruisers on drop-offs; pike ambushes.",
+        "winter": "Slow presentations near ice edges; suspended chironomids."
+      },
+      "notes": "Wind can be severe; check boating regs and closures."
+    },
+    {
+      "id": "spinney_reservoir",
+      "name": "Spinney Mountain Reservoir",
+      "type": "lake",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Park",
+      "lat": 38.829,
+      "lng": -105.534,
+      "usgs_gages": [],
+      "shop_ids": [
+        "anglers_covey",
+        "the_peak_fly_shop"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout",
+        "Cutthroat Trout",
+        "Northern Pike"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches #8\u201312",
+            "Chironomids #12\u201316",
+            "Damsels #10\u201314",
+            "Scuds #12\u201316"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches",
+            "Chironomids (deeper mid-day)",
+            "Damsels near weeds"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Leeches",
+            "Scuds",
+            "Chironomids (late)",
+            "Buggers"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310",
+            "Articulated Pike Bunny (black/olive) 4\u20136\"",
+            "Double Deceiver 6\u20138\""
+          ],
+          "generic": [
+            "Ice edge leeches",
+            "Slow scuds",
+            "Suspended chironomids"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Chironomids, scuds, and leeches on shoals; pike streamers on flats.",
+        "summer": "Deeper chironomid rigs; damsels near weeds; leeches low light.",
+        "fall": "Leeches/scuds on drop-offs; twitch buggers; pike stalk edges.",
+        "winter": "Slow strip leeches; suspended chironomids."
+      },
+      "notes": "Special regs; famous for big trout\u2014windy!"
+    },
+    {
+      "id": "antero_reservoir",
+      "name": "Antero Reservoir",
+      "type": "lake",
+      "basin": "South Platte",
+      "region": "Front Range",
+      "county": "Park",
+      "lat": 38.997,
+      "lng": -105.873,
+      "usgs_gages": [],
+      "shop_ids": [
+        "anglers_covey",
+        "the_peak_fly_shop"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout",
+        "Cutthroat Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310"
+          ],
+          "generic": [
+            "Leeches #8\u201312",
+            "Chironomids #12\u201316",
+            "Damsels #10\u201314",
+            "Scuds #12\u201316"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310"
+          ],
+          "generic": [
+            "Leeches",
+            "Chironomids (deeper mid-day)",
+            "Damsels near weeds"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310"
+          ],
+          "generic": [
+            "Leeches",
+            "Scuds",
+            "Chironomids (late)",
+            "Buggers"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Balanced Leech (black/olive) #8\u201312",
+            "Chironomid (Chromie/Ice Cream Cone) #12\u201316",
+            "Damsel Nymph #10\u201314",
+            "Scud (olive) #12\u201316",
+            "Woolly Bugger (olive/black) #6\u201310"
+          ],
+          "generic": [
+            "Ice edge leeches",
+            "Slow scuds",
+            "Suspended chironomids"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Leeches/chironomids on flats; slow hand-twist retrieves.",
+        "summer": "Damsels/chironomids; move to deeper water mid-day.",
+        "fall": "Leeches/scuds as water cools; slow strips.",
+        "winter": "Near ice edge; very slow suspensions."
+      },
+      "notes": "Shallow bowl\u2014watch for algae/wind."
+    },
+    {
+      "id": "blue_river_silverthorne",
+      "name": "Blue River \u2013 Silverthorne (below Dillon Dam)",
+      "type": "river",
+      "basin": "Colorado",
+      "region": "Summit/Grand",
+      "county": "Summit",
+      "lat": 39.626,
+      "lng": -106.071,
+      "usgs_gages": [
+        "09050700"
+      ],
+      "shop_ids": [
+        "cutthroat_anglers",
+        "vail_valley_anglers",
+        "trouts_denver",
+        "blue_quill_anglers"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mercury Midge #20\u201322",
+            "Top Secret Midge #20\u201322",
+            "RS2 (gray/olive) #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "WD-40 (brown/black) #18\u201322",
+            "Mysis Shrimp #14\u201318 (below dam)"
+          ],
+          "generic": [
+            "Midge larva/pupa black/cream #20\u201322",
+            "Baetis emerger #18\u201320",
+            "Slim tungsten nymph #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper (Amy\u2019s Ant/Chubby) #10\u201312 + Perdigon dropper #18\u201320",
+            "Pats Rubber Legs #8\u201310 (where stones)"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper (#10\u201312 + #18\u201320 PT/Perdigon)",
+            "Attractor nymph #16\u201318"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "Barr Emerger BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Thin Mint Bugger #6\u20138",
+            "Sculpzilla (olive) #6",
+            "Mysis Shrimp #14\u201318 (below dam)"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Midge larva #20\u201322",
+            "Small streamer/sculpin #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Chocolate Foam Wing Emerger #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322",
+            "Mysis Shrimp #14\u201318 (below dam)"
+          ],
+          "generic": [
+            "Tiny midge nymphs #20\u201324",
+            "Gnat/dry midge #20\u201322",
+            "Slim tungsten midge #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Mysis after release pulses; midge/BWO in soft water.",
+        "summer": "Caddis/PMDs; hopper-dropper in riffles; mysis on spikes.",
+        "fall": "BWOs under clouds; mysis below dam; small streamers early/late.",
+        "winter": "Midge + mysis combo; slow indicator drifts."
+      },
+      "notes": "Outlet tailwater can be technical; town traffic and shoppers = crowds."
+    },
+    {
+      "id": "williams_fork_parshall",
+      "name": "Williams Fork \u2013 Parshall",
+      "type": "river",
+      "basin": "Colorado",
+      "region": "Summit/Grand",
+      "county": "Grand",
+      "lat": 40.046,
+      "lng": -106.251,
+      "usgs_gages": [
+        "09038500"
+      ],
+      "shop_ids": [
+        "cutthroat_anglers",
+        "blue_quill_anglers",
+        "vail_valley_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pats Rubber Legs #6\u201310",
+            "Prince Nymph #12\u201316",
+            "Pheasant Tail #14\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Mayfly nymph #14\u201318",
+            "Baetis emerger #18\u201320"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "Parachute Adams #14\u201318",
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Perdigon (olive/black) #16\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Dry caddis #14\u201316",
+            "Hopper-dropper",
+            "Foam terrestrials #10\u201314"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Perdigon #18\u201320",
+            "Thin Mint/Goldie #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Slim mayfly nymph #18\u201320",
+            "Streamer #4\u20138"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322",
+            "Egg pattern (where legal) #12\u201316"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322",
+            "Small eggs #12\u201316",
+            "Split shot + indicator"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Stones/PTs; BWOs in afternoons; careful wading at higher flows.",
+        "summer": "Dry-dropper along banks; caddis evenings.",
+        "fall": "BWO days; small streamers during low light.",
+        "winter": "Midge nymph rigs in slower seams."
+      },
+      "notes": "Flows influenced by Williams Fork Reservoir releases."
+    },
+    {
+      "id": "colorado_river_pumphouse",
+      "name": "Colorado River \u2013 Pumphouse (Gore Canyon)",
+      "type": "river",
+      "basin": "Colorado",
+      "region": "Summit/Grand",
+      "county": "Grand",
+      "lat": 39.957,
+      "lng": -106.515,
+      "usgs_gages": [
+        "09057500"
+      ],
+      "shop_ids": [
+        "blue_quill_anglers",
+        "cutthroat_anglers",
+        "minturn_anglers",
+        "vail_valley_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout",
+        "Mountain Whitefish"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pat's Rubber Legs #6\u201310",
+            "Perdigon #16\u201318",
+            "RS2 #18\u201320",
+            "Thin Mint #6\u20138"
+          ],
+          "generic": [
+            "Stonefly nymph #6\u201310",
+            "Slim mayfly #16\u201318",
+            "Small streamer #6\u20138"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Elk Hair Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper + Perdigon",
+            "Goldie/Thin Mint #6\u20138"
+          ],
+          "generic": [
+            "Caddis dry #14\u201316",
+            "Hopper-dropper",
+            "Attractor streamer #6\u20138"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Sculpzilla #4\u20136"
+          ],
+          "generic": [
+            "BWO dry/emerger #18\u201320",
+            "Streamer #4\u20136"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "RS2 #20\u201322",
+            "Small leeches #8\u201310"
+          ],
+          "generic": [
+            "Midge larva #20\u201322",
+            "Small leech #8\u201310"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Nymph deep seams; swing/thin streamer on warm bumps.",
+        "summer": "Dry-dropper along banks; evening caddis; boats open more water.",
+        "fall": "BWOs on clouds; streamer banks at low light.",
+        "winter": "Slow nymph rigs in softer lanes; watch for shelf ice."
+      },
+      "notes": "Flows vary with upstream releases & irrigation."
+    },
+    {
+      "id": "colorado_river_glenwood",
+      "name": "Colorado River \u2013 Glenwood",
+      "type": "river",
+      "basin": "Colorado",
+      "region": "Roaring Fork",
+      "county": "Garfield",
+      "lat": 39.549,
+      "lng": -107.325,
+      "usgs_gages": [
+        "09085000"
+      ],
+      "shop_ids": [
+        "roaring_fork_anglers",
+        "taylor_creek",
+        "frying_pan_anglers",
+        "vail_valley_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout",
+        "Mountain Whitefish"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pat's Rubber Legs #6\u201310",
+            "Prince #12\u201316",
+            "RS2 #18\u201320",
+            "Goldie #4\u20136"
+          ],
+          "generic": [
+            "Stonefly nymph",
+            "Mayfly nymph #14\u201318",
+            "Streamer"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Hopper + Perdigon",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Caddis dry",
+            "Hopper-dropper",
+            "Terrestrials"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO Sparkle Dun #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Sculpzilla #4\u20136"
+          ],
+          "generic": [
+            "BWO dry/emerger",
+            "Streamer"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Edges at higher flows; nymph stones/mayflies.",
+        "summer": "Big water\u2014focus on soft banks and seams; hopper-dropper shines.",
+        "fall": "Clouds bring BWOs; streamer bite early/late.",
+        "winter": "Pick softer inside turns; small midges."
+      },
+      "notes": "Clarity can swing with storms; consider boat for access."
+    },
+    {
+      "id": "eagle_river_edwards",
+      "name": "Eagle River \u2013 Edwards to Gypsum",
+      "type": "river",
+      "basin": "Colorado",
+      "region": "Summit/Grand",
+      "county": "Eagle",
+      "lat": 39.644,
+      "lng": -106.594,
+      "usgs_gages": [
+        "09070000"
+      ],
+      "shop_ids": [
+        "minturn_anglers",
+        "vail_valley_anglers",
+        "cutthroat_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pat's Rubber Legs #6\u201310",
+            "Perdigon #16\u201318",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph",
+            "Slim mayfly"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Caddis #14\u201316",
+            "PMD #16\u201318",
+            "Hopper + Perdigon",
+            "Ant/Beetle #14\u201316"
+          ],
+          "generic": [
+            "Caddis dry",
+            "Hopper-dropper",
+            "Terrestrials"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Thin Mint #6\u20138"
+          ],
+          "generic": [
+            "BWO dry/emerger",
+            "Small streamer"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Watch runoff\u2014fish inside seams; stones + baetis.",
+        "summer": "Caddis & PMDs; dry-dropper; evening pops.",
+        "fall": "Baetis on clouds; streamers on drop-offs.",
+        "winter": "Target slower troughs with midges."
+      },
+      "notes": "Clarity swings in runoff; wading improves late summer."
+    },
+    {
+      "id": "roaring_fork_midvalley",
+      "name": "Roaring Fork \u2013 Basalt to Glenwood",
+      "type": "river",
+      "basin": "Roaring Fork",
+      "region": "Roaring Fork",
+      "county": "Pitkin/Garfield",
+      "lat": 39.368,
+      "lng": -107.033,
+      "usgs_gages": [
+        "09085000"
+      ],
+      "shop_ids": [
+        "roaring_fork_anglers",
+        "taylor_creek",
+        "frying_pan_anglers"
+      ],
+      "species": [
+        "Brown Trout",
+        "Rainbow Trout",
+        "Mountain Whitefish"
+      ],
+      "crowd_level": "medium",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Pat's Rubber Legs #6\u201310",
+            "Prince #12\u201316",
+            "RS2 #18\u201320"
+          ],
+          "generic": [
+            "Stonefly nymph",
+            "Mayfly nymph"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "Caddis #14\u201316",
+            "PMD #16\u201318",
+            "Green Drake (July) #10\u201312",
+            "Hopper + Perdigon"
+          ],
+          "generic": [
+            "Caddis dry",
+            "PMD dry",
+            "Hopper-dropper"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO #18\u201320",
+            "JuJu Baetis #18\u201320",
+            "Sculpzilla #4\u20136"
+          ],
+          "generic": [
+            "BWO dry/emerger",
+            "Streamer"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Zebra Midge #20\u201322",
+            "WD-40 #20\u201322"
+          ],
+          "generic": [
+            "Midge larva/pupa #20\u201322"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Nymph stones/mayflies; edges during high flows.",
+        "summer": "Drakes/PMDs/Caddis depending on hatch; big river\u2014boats or long wades.",
+        "fall": "BWOs on clouds; strong streamer potential.",
+        "winter": "Midge nymphing in soft buckets."
+      },
+      "notes": "Green Drake timing is a highlight; watch for raft traffic."
+    },
+    {
+      "id": "fryingpan_tailwater",
+      "name": "Fryingpan River \u2013 below Ruedi",
+      "type": "river",
+      "basin": "Roaring Fork",
+      "region": "Roaring Fork",
+      "county": "Pitkin",
+      "lat": 39.373,
+      "lng": -106.817,
+      "usgs_gages": [
+        "09080400"
+      ],
+      "shop_ids": [
+        "taylor_creek",
+        "frying_pan_anglers"
+      ],
+      "species": [
+        "Rainbow Trout",
+        "Brown Trout"
+      ],
+      "crowd_level": "high",
+      "flies": {
+        "spring": {
+          "specific": [
+            "Mysis Shrimp #14\u201318",
+            "RS2 #18\u201322",
+            "Mercury Midge #20\u201322"
+          ],
+          "generic": [
+            "Mysis",
+            "Midge/Baetis emergers"
+          ]
+        },
+        "summer": {
+          "specific": [
+            "PMD Sparkle Dun #16\u201318",
+            "Mysis #14\u201318",
+            "Elk Hair Caddis #14\u201316"
+          ],
+          "generic": [
+            "PMD dry",
+            "Caddis",
+            "Mysis"
+          ]
+        },
+        "fall": {
+          "specific": [
+            "BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Mysis #14\u201318"
+          ],
+          "generic": [
+            "BWO emergers",
+            "Midge",
+            "Mysis"
+          ]
+        },
+        "winter": {
+          "specific": [
+            "Mysis #14\u201318",
+            "Mercury Midge #20\u201324",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "generic": [
+            "Mysis",
+            "Midges tiny"
+          ]
+        }
+      },
+      "tactics": {
+        "spring": "Technical sight nymphing with mysis/midges/BWOs.",
+        "summer": "PMDs and caddis; mysis steady near dam.",
+        "fall": "BWOs on clouds; mysis remains staple.",
+        "winter": "Tiny midges + mysis; long leaders/6\u20137x."
+      },
+      "notes": "World-famous tailwater; crowded near the Bend Pool/Toilet Bowl."
+    },
+    {
+      "id": "ark_bsc_cotopaxi",
+      "name": "Arkansas River – Bighorn Sheep Canyon (Cotopaxi)",
+      "type": "river",
+      "basin": "Arkansas",
+      "region": "Upper Arkansas",
+      "county": "Fremont",
+      "lat": 38.371,
+      "lng": -105.689,
+      "usgs_gages": ["07094500"],
+      "shop_ids": ["royal_gorge_anglers", "ark_anglers_salida", "ark_anglers_bv"],
+      "species": ["Brown Trout", "Rainbow Trout"],
+      "crowd_level": "medium"
+    },
+    {
+      "id": "ark_bsc_texas_creek",
+      "name": "Arkansas River – Bighorn Sheep Canyon (Texas Creek)",
+      "type": "river",
+      "basin": "Arkansas",
+      "region": "Upper Arkansas",
+      "county": "Fremont",
+      "lat": 38.449,
+      "lng": -105.577,
+      "usgs_gages": ["07094500"],
+      "shop_ids": ["royal_gorge_anglers", "ark_anglers_salida", "ark_anglers_bv"],
+      "species": ["Brown Trout", "Rainbow Trout"],
+      "crowd_level": "medium"
+    },
+    {
+      "id": "ark_salida_rincon",
+      "name": "Arkansas River – Salida to Rincon",
+      "type": "river",
+      "basin": "Arkansas",
+      "region": "Upper Arkansas",
+      "county": "Chaffee/Fremont",
+      "lat": 38.486,
+      "lng": -106.000,
+      "usgs_gages": ["07093700"],
+      "shop_ids": ["ark_anglers_salida", "ark_anglers_bv"],
+      "species": ["Brown Trout", "Rainbow Trout"],
+      "crowd_level": "high"
+    },
+    {
+      "id": "deweese_reservoir",
+      "name": "DeWeese Reservoir",
+      "type": "lake",
+      "basin": "Arkansas",
+      "region": "Upper Arkansas",
+      "county": "Custer",
+      "lat": 38.177,
+      "lng": -105.493,
+      "usgs_gages": [],
+      "shop_ids": ["royal_gorge_anglers"],
+      "species": ["Rainbow Trout", "Brown Trout", "Tiger Muskie"],
+      "crowd_level": "medium"
+    },
+            {
+          "id": "poudre_lower_canyon",
+          "name": "Cache la Poudre \u2013 Lower Canyon",
+          "type": "river",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.687,
+          "lng": -105.275,
+          "usgs_gages": [
+            "06752260"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop",
+            "laughing_grizzly"
+          ],
+          "species": [
+            "Brown Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Pat's Rubber Legs #6\u201310",
+                "Perdigon #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Stonefly nymph",
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "PMD #16\u201318",
+                "Hopper + Perdigon",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "PMD dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "JuJu Baetis #18\u201320",
+                "Thin Mint #6\u20138"
+              ],
+              "generic": [
+                "BWO dry/emerger",
+                "Streamer"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322",
+                "WD-40 #20\u201322"
+              ],
+              "generic": [
+                "Midge larva/pupa #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Edge water during spikes; stones + baetis.",
+            "summer": "Dry-dropper along banks and pocket water.",
+            "fall": "Baetis on overcast; streamer during low light.",
+            "winter": "Mid-day nymphing in slower troughs."
+          },
+          "notes": "Quick to color after storms; busy near town."
+        },
+        {
+          "id": "poudre_upper",
+          "name": "Cache la Poudre \u2013 Upper (Rustic \u2192 Cameron Pass)",
+          "type": "river",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.706,
+          "lng": -105.681,
+          "usgs_gages": [
+            "06752000"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Brown Trout",
+            "Rainbow Trout",
+            "Brook Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Prince #12\u201316",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph",
+                "Baetis emerger"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Hopper/terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "JuJu Baetis #18\u201320"
+              ],
+              "generic": [
+                "BWO dry/emerger"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Pocket-water nymphing; stealthy approaches.",
+            "summer": "Dry-dropper all day; prospect riffles/edges.",
+            "fall": "BWOs on clouds; small streamers in pools.",
+            "winter": "Fish mid-day in sunlit pools."
+          },
+          "notes": "Road access improves coverage; watch runoff."
+        },
+        {
+          "id": "joe_wright_creek",
+          "name": "Joe Wright Creek",
+          "type": "creek",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.613,
+          "lng": -105.887,
+          "usgs_gages": [
+            "06733000"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Arctic Grayling",
+            "Brook Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWO dry/emerger"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Small water stealth; short drifts.",
+            "summer": "Dry-dropper; grayling on dries in riffles.",
+            "fall": "BWO days; small dries.",
+            "winter": "Limited; often iced."
+          },
+          "notes": "Short seasons at elevation."
+        },
+        {
+          "id": "joe_wright_reservoir",
+          "name": "Joe Wright Reservoir",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.615,
+          "lng": -105.885,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Arctic Grayling",
+            "Rainbow Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chironomid (Chromie) #12\u201316",
+                "Damsel Nymph #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where applicable"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Leeches & chironomids; wind lanes.",
+            "summer": "Callibaetis afternoons; grayling on dries nearby.",
+            "fall": "Leeches along weed edges.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Alpine stillwater; weather changes quickly."
+        },
+        {
+          "id": "upper_big_thompson",
+          "name": "Upper Big Thompson (above Estes)",
+          "type": "river",
+          "basin": "Big Thompson",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.377,
+          "lng": -105.529,
+          "usgs_gages": [],
+          "shop_ids": [
+            "laughing_grizzly",
+            "rocky_mountain_anglers",
+            "front_range_anglers"
+          ],
+          "species": [
+            "Brook Trout",
+            "Rainbow Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Stealthy pocket water.",
+            "summer": "Dry-dropper; cover a lot of water.",
+            "fall": "Small dries in meadow stretches.",
+            "winter": "Short windows mid-day."
+          },
+          "notes": "Flows can be low; handle fish gently."
+        },
+        {
+          "id": "rmnp_moraine_park",
+          "name": "RMNP \u2013 Moraine Park (Big T headwaters)",
+          "type": "river",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.356,
+          "lng": -105.586,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Rainbow Trout",
+            "Brook Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Griffith\u2019s Gnat #20\u201322",
+                "RS2 #18\u201322"
+              ],
+              "generic": [
+                "Midges"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Green Drake #10\u201312",
+                "PMD #16\u201318",
+                "Elk Hair Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Drakes",
+                "PMD",
+                "Caddis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "BWOs",
+                "Midges"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short cold windows; tiny midges.",
+            "summer": "Prime: drakes/PMDs/terrestrials; stealth in meadows.",
+            "fall": "BWOs and midges; low clear water.",
+            "winter": "Mostly closed by cold/snow."
+          },
+          "notes": "Park pass/entry required; respect closures."
+        },
+        {
+          "id": "rmnp_glacier_creek",
+          "name": "RMNP \u2013 Glacier Creek",
+          "type": "creek",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.309,
+          "lng": -105.635,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Midges/Mayflies"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Green Drake #10\u201312",
+                "Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Drakes",
+                "Caddis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short midge windows; careful wading.",
+            "summer": "Dry-dropper; pocket water; stealth.",
+            "fall": "Small dries; clear water.",
+            "winter": "Often frozen."
+          },
+          "notes": "Popular hikes nearby\u2014go early."
+        },
+        {
+          "id": "rmnp_fall_river",
+          "name": "RMNP \u2013 Fall River",
+          "type": "river",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.401,
+          "lng": -105.644,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Midges/Mayflies"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Caddis",
+                "Terrestrals"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short windows; tiny bugs.",
+            "summer": "Meadow stealth; small dries/terrestrials.",
+            "fall": "BWOs on clouds.",
+            "winter": "Mostly iced."
+          },
+          "notes": "Wildlife common; give elk space."
+        },
+        {
+          "id": "rmnp_high_lakes",
+          "name": "RMNP \u2013 High Alpine Lakes",
+          "type": "lake",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer/Grand",
+          "lat": 40.31,
+          "lng": -105.664,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout"
+          ],
+          "crowd_level": "variable",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #10\u201312"
+              ],
+              "generic": [
+                "Leeches"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Small hoppers #12\u201314"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Leeches",
+                "Midges"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "\u2014"
+              ],
+              "generic": [
+                "\u2014"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Ice-off windows; leeches slow-and-low.",
+            "summer": "Sight-fish cruising cutts; terrestrials and callibaetis.",
+            "fall": "Leeches/midges as temps fall.",
+            "winter": "Access/weather dependent."
+          },
+          "notes": "Check closures; leave no trace."
+        },
+        {
+          "id": "horsetooth_reservoir",
+          "name": "Horsetooth Reservoir",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.559,
+          "lng": -105.156,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Smallmouth Bass",
+            "Walleye",
+            "Carp",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Clouser Minnow #2\u20136",
+                "Game Changer #2\u20134",
+                "Crayfish #2\u20136",
+                "Balanced Leech #6\u201310"
+              ],
+              "generic": [
+                "Baitfish",
+                "Crayfish",
+                "Leeches"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Baitfish #2\u20136",
+                "Crayfish #2\u20136",
+                "Carp patterns"
+              ],
+              "generic": [
+                "Baitfish",
+                "Crayfish",
+                "Carp flies"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Baitfish #2\u20136",
+                "Leeches #6\u201310"
+              ],
+              "generic": [
+                "Baitfish",
+                "Leeches"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Slow leeches",
+                "Under-cork minnows"
+              ],
+              "generic": [
+                "Leeches",
+                "Suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Smallies/walleye on points; leeches/minnows.",
+            "summer": "Carp flats on hot days; low-light smallies.",
+            "fall": "Baitfish bite revs up.",
+            "winter": "Limited open water."
+          },
+          "notes": "Windy; watch boating regs."
+        },
+        {
+          "id": "red_feather_parvin",
+          "name": "Red Feather Lakes \u2013 Parvin",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.812,
+          "lng": -105.568,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Tiger Muskie",
+            "Brown Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check regs."
+          },
+          "notes": "State Wildlife Area rules; check access."
+        },
+        {
+          "id": "red_feather_dowdy",
+          "name": "Red Feather Lakes \u2013 Dowdy",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.833,
+          "lng": -105.595,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check regs."
+          },
+          "notes": "Heavy recreation on weekends."
+        },
+        {
+          "id": "red_feather_west",
+          "name": "Red Feather Lakes \u2013 West",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.826,
+          "lng": -105.604,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Smaller and quieter."
+        },
+        {
+          "id": "red_feather_east",
+          "name": "Red Feather Lakes \u2013 East",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.832,
+          "lng": -105.586,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Check State Wildlife Area rules."
+        },
+      
+    
+    {
+      "water_id":"ark_bsc_cotopaxi",
+      "baseline":{"label":"medium","index":0.55},
+      "parking":"pullouts","access":"roadside",
+      "notes":"Popular pullouts; rafters in summer.",
+      "weekday_profile":{"mon":0.9,"tue":0.9,"wed":0.95,"thu":1.0,"fri":1.1,"sat":1.5,"sun":1.3},
+      "season_profile":{"jan":0.5,"feb":0.6,"mar":0.8,"apr":1.0,"may":1.2,"jun":1.3,"jul":1.3,"aug":1.2,"sep":1.0,"oct":0.9,"nov":0.7,"dec":0.5}
+    },
+    {
+      "water_id":"ark_bsc_texas_creek",
+      "baseline":{"label":"medium","index":0.55},
+      "parking":"pullouts","access":"roadside",
+      "notes":"Mix of anglers/rafters; weekends busy.",
+      "weekday_profile":{"mon":0.9,"tue":0.9,"wed":0.95,"thu":1.0,"fri":1.1,"sat":1.5,"sun":1.3},
+      "season_profile":{"jan":0.5,"feb":0.6,"mar":0.8,"apr":1.0,"may":1.2,"jun":1.3,"jul":1.3,"aug":1.2,"sep":1.0,"oct":0.9,"nov":0.7,"dec":0.5}
+    },
+    {
+      "water_id":"ark_salida_rincon",
+      "baseline":{"label":"high","index":0.75},
+      "parking":"lots/pullouts","access":"roadside",
+      "notes":"Near Salida; popular.",
+      "weekday_profile":{"mon":0.9,"tue":0.9,"wed":0.95,"thu":1.0,"fri":1.1,"sat":1.6,"sun":1.35},
+      "season_profile":{"jan":0.5,"feb":0.6,"mar":0.9,"apr":1.1,"may":1.2,"jun":1.3,"jul":1.4,"aug":1.3,"sep":1.1,"oct":0.9,"nov":0.7,"dec":0.5}
+    },
+    {
+      "water_id":"deweese_reservoir",
+      "baseline":{"label":"medium","index":0.55},
+      "parking":"ramps","access":"boat/shore",
+      "notes":"Family traffic on nice weekends.",
+      "weekday_profile":{"mon":0.85,"tue":0.85,"wed":0.9,"thu":0.95,"fri":1.05,"sat":1.4,"sun":1.25},
+      "season_profile":{"jan":0.6,"feb":0.6,"mar":0.8,"apr":0.9,"may":1.0,"jun":1.2,"jul":1.3,"aug":1.2,"sep":1.0,"oct":0.9,"nov":0.7,"dec":0.6}
+    },
+    
+        {
+          "id": "poudre_lower_canyon",
+          "name": "Cache la Poudre \u2013 Lower Canyon",
+          "type": "river",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.687,
+          "lng": -105.275,
+          "usgs_gages": [
+            "06752260"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop",
+            "laughing_grizzly"
+          ],
+          "species": [
+            "Brown Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Pat's Rubber Legs #6\u201310",
+                "Perdigon #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Stonefly nymph",
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "PMD #16\u201318",
+                "Hopper + Perdigon",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "PMD dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "JuJu Baetis #18\u201320",
+                "Thin Mint #6\u20138"
+              ],
+              "generic": [
+                "BWO dry/emerger",
+                "Streamer"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322",
+                "WD-40 #20\u201322"
+              ],
+              "generic": [
+                "Midge larva/pupa #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Edge water during spikes; stones + baetis.",
+            "summer": "Dry-dropper along banks and pocket water.",
+            "fall": "Baetis on overcast; streamer during low light.",
+            "winter": "Mid-day nymphing in slower troughs."
+          },
+          "notes": "Quick to color after storms; busy near town."
+        },
+        {
+          "id": "poudre_upper",
+          "name": "Cache la Poudre \u2013 Upper (Rustic \u2192 Cameron Pass)",
+          "type": "river",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.706,
+          "lng": -105.681,
+          "usgs_gages": [
+            "06752000"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Brown Trout",
+            "Rainbow Trout",
+            "Brook Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Prince #12\u201316",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph",
+                "Baetis emerger"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Hopper/terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "JuJu Baetis #18\u201320"
+              ],
+              "generic": [
+                "BWO dry/emerger"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Pocket-water nymphing; stealthy approaches.",
+            "summer": "Dry-dropper all day; prospect riffles/edges.",
+            "fall": "BWOs on clouds; small streamers in pools.",
+            "winter": "Fish mid-day in sunlit pools."
+          },
+          "notes": "Road access improves coverage; watch runoff."
+        },
+        {
+          "id": "joe_wright_creek",
+          "name": "Joe Wright Creek",
+          "type": "creek",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.613,
+          "lng": -105.887,
+          "usgs_gages": [
+            "06733000"
+          ],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Arctic Grayling",
+            "Brook Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Elk Hair Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWO dry/emerger"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Small water stealth; short drifts.",
+            "summer": "Dry-dropper; grayling on dries in riffles.",
+            "fall": "BWO days; small dries.",
+            "winter": "Limited; often iced."
+          },
+          "notes": "Short seasons at elevation."
+        },
+        {
+          "id": "joe_wright_reservoir",
+          "name": "Joe Wright Reservoir",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.615,
+          "lng": -105.885,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Arctic Grayling",
+            "Rainbow Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chironomid (Chromie) #12\u201316",
+                "Damsel Nymph #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where applicable"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Leeches & chironomids; wind lanes.",
+            "summer": "Callibaetis afternoons; grayling on dries nearby.",
+            "fall": "Leeches along weed edges.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Alpine stillwater; weather changes quickly."
+        },
+        {
+          "id": "upper_big_thompson",
+          "name": "Upper Big Thompson (above Estes)",
+          "type": "river",
+          "basin": "Big Thompson",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.377,
+          "lng": -105.529,
+          "usgs_gages": [],
+          "shop_ids": [
+            "laughing_grizzly",
+            "rocky_mountain_anglers",
+            "front_range_anglers"
+          ],
+          "species": [
+            "Brook Trout",
+            "Rainbow Trout",
+            "Cutthroat Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "RS2 #18\u201320"
+              ],
+              "generic": [
+                "Mayfly nymph"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Caddis #14\u201316",
+                "Hopper #12\u201314",
+                "Ant/Beetle #14\u201316"
+              ],
+              "generic": [
+                "Caddis dry",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Zebra Midge #20\u201322"
+              ],
+              "generic": [
+                "Midge nymph #20\u201322"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Stealthy pocket water.",
+            "summer": "Dry-dropper; cover a lot of water.",
+            "fall": "Small dries in meadow stretches.",
+            "winter": "Short windows mid-day."
+          },
+          "notes": "Flows can be low; handle fish gently."
+        },
+        {
+          "id": "rmnp_moraine_park",
+          "name": "RMNP \u2013 Moraine Park (Big T headwaters)",
+          "type": "river",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.356,
+          "lng": -105.586,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Rainbow Trout",
+            "Brook Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Griffith\u2019s Gnat #20\u201322",
+                "RS2 #18\u201322"
+              ],
+              "generic": [
+                "Midges"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Green Drake #10\u201312",
+                "PMD #16\u201318",
+                "Elk Hair Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Drakes",
+                "PMD",
+                "Caddis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "BWOs",
+                "Midges"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short cold windows; tiny midges.",
+            "summer": "Prime: drakes/PMDs/terrestrials; stealth in meadows.",
+            "fall": "BWOs and midges; low clear water.",
+            "winter": "Mostly closed by cold/snow."
+          },
+          "notes": "Park pass/entry required; respect closures."
+        },
+        {
+          "id": "rmnp_glacier_creek",
+          "name": "RMNP \u2013 Glacier Creek",
+          "type": "creek",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.309,
+          "lng": -105.635,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Midges/Mayflies"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Green Drake #10\u201312",
+                "Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Drakes",
+                "Caddis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short midge windows; careful wading.",
+            "summer": "Dry-dropper; pocket water; stealth.",
+            "fall": "Small dries; clear water.",
+            "winter": "Often frozen."
+          },
+          "notes": "Popular hikes nearby\u2014go early."
+        },
+        {
+          "id": "rmnp_fall_river",
+          "name": "RMNP \u2013 Fall River",
+          "type": "river",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer",
+          "lat": 40.401,
+          "lng": -105.644,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "PT #16\u201318",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Midges/Mayflies"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Caddis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Hopper #10\u201312"
+              ],
+              "generic": [
+                "Caddis",
+                "Terrestrals"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "BWO #18\u201320"
+              ],
+              "generic": [
+                "BWOs"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Midges small"
+              ],
+              "generic": [
+                "Tiny midges #20\u201324"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Short windows; tiny bugs.",
+            "summer": "Meadow stealth; small dries/terrestrials.",
+            "fall": "BWOs on clouds.",
+            "winter": "Mostly iced."
+          },
+          "notes": "Wildlife common; give elk space."
+        },
+        {
+          "id": "rmnp_high_lakes",
+          "name": "RMNP \u2013 High Alpine Lakes",
+          "type": "lake",
+          "basin": "RMNP",
+          "region": "RMNP",
+          "county": "Larimer/Grand",
+          "lat": 40.31,
+          "lng": -105.664,
+          "usgs_gages": [],
+          "shop_ids": [
+            "rocky_mountain_anglers",
+            "front_range_anglers",
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Cutthroat Trout",
+            "Brook Trout"
+          ],
+          "crowd_level": "variable",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #10\u201312"
+              ],
+              "generic": [
+                "Leeches"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Ant/Beetle #14\u201316",
+                "Small hoppers #12\u201314"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Terrestrials"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "generic": [
+                "Leeches",
+                "Midges"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "\u2014"
+              ],
+              "generic": [
+                "\u2014"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Ice-off windows; leeches slow-and-low.",
+            "summer": "Sight-fish cruising cutts; terrestrials and callibaetis.",
+            "fall": "Leeches/midges as temps fall.",
+            "winter": "Access/weather dependent."
+          },
+          "notes": "Check closures; leave no trace."
+        },
+        {
+          "id": "horsetooth_reservoir",
+          "name": "Horsetooth Reservoir",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.559,
+          "lng": -105.156,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Smallmouth Bass",
+            "Walleye",
+            "Carp",
+            "Rainbow Trout"
+          ],
+          "crowd_level": "high",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Clouser Minnow #2\u20136",
+                "Game Changer #2\u20134",
+                "Crayfish #2\u20136",
+                "Balanced Leech #6\u201310"
+              ],
+              "generic": [
+                "Baitfish",
+                "Crayfish",
+                "Leeches"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Baitfish #2\u20136",
+                "Crayfish #2\u20136",
+                "Carp patterns"
+              ],
+              "generic": [
+                "Baitfish",
+                "Crayfish",
+                "Carp flies"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Baitfish #2\u20136",
+                "Leeches #6\u201310"
+              ],
+              "generic": [
+                "Baitfish",
+                "Leeches"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Slow leeches",
+                "Under-cork minnows"
+              ],
+              "generic": [
+                "Leeches",
+                "Suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Smallies/walleye on points; leeches/minnows.",
+            "summer": "Carp flats on hot days; low-light smallies.",
+            "fall": "Baitfish bite revs up.",
+            "winter": "Limited open water."
+          },
+          "notes": "Windy; watch boating regs."
+        },
+        {
+          "id": "red_feather_parvin",
+          "name": "Red Feather Lakes \u2013 Parvin",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.812,
+          "lng": -105.568,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Tiger Muskie",
+            "Brown Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check regs."
+          },
+          "notes": "State Wildlife Area rules; check access."
+        },
+        {
+          "id": "red_feather_dowdy",
+          "name": "Red Feather Lakes \u2013 Dowdy",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.833,
+          "lng": -105.595,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "medium",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check regs."
+          },
+          "notes": "Heavy recreation on weekends."
+        },
+        {
+          "id": "red_feather_west",
+          "name": "Red Feather Lakes \u2013 West",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.826,
+          "lng": -105.604,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Smaller and quieter."
+        },
+        {
+          "id": "red_feather_east",
+          "name": "Red Feather Lakes \u2013 East",
+          "type": "lake",
+          "basin": "Poudre",
+          "region": "Northern Front Range",
+          "county": "Larimer",
+          "lat": 40.832,
+          "lng": -105.586,
+          "usgs_gages": [],
+          "shop_ids": [
+            "st_peters_fly_shop"
+          ],
+          "species": [
+            "Rainbow Trout",
+            "Brown Trout"
+          ],
+          "crowd_level": "low",
+          "flies": {
+            "spring": {
+              "specific": [
+                "Balanced Leech #8\u201312",
+                "Chromie #12\u201316",
+                "Damsel #10\u201314"
+              ],
+              "generic": [
+                "Leeches",
+                "Chironomids",
+                "Damsels"
+              ]
+            },
+            "summer": {
+              "specific": [
+                "Callibaetis #14\u201316",
+                "Leech #8\u201312"
+              ],
+              "generic": [
+                "Callibaetis",
+                "Leeches"
+              ]
+            },
+            "fall": {
+              "specific": [
+                "Leeches #8\u201312",
+                "Scuds #12\u201316"
+              ],
+              "generic": [
+                "Leeches",
+                "Scuds"
+              ]
+            },
+            "winter": {
+              "specific": [
+                "Ice patterns where allowed"
+              ],
+              "generic": [
+                "Slow suspensions"
+              ]
+            }
+          },
+          "tactics": {
+            "spring": "Chironomids & leeches near shelves.",
+            "summer": "Callibaetis afternoons; wind lanes.",
+            "fall": "Leeches/scuds along weeds.",
+            "winter": "Often iced; check access."
+          },
+          "notes": "Check State Wildlife Area rules."
+        }
+      
+    
+  ]
+}

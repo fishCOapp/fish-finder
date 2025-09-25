@@ -1,0 +1,728 @@
+{
+  "generated_at": "2025-09-25T04:15:38.393177Z",
+  "defaults": {
+    "weekday_base": 0.5,
+    "weekend_multiplier": 1.35,
+    "holiday_multiplier": 1.6,
+    "after_work_multiplier": 1.15,
+    "distance_decay_mi": [
+      [
+        0,
+        1.3
+      ],
+      [
+        25,
+        1.15
+      ],
+      [
+        50,
+        1.0
+      ],
+      [
+        75,
+        0.9
+      ],
+      [
+        100,
+        0.85
+      ],
+      [
+        150,
+        0.8
+      ]
+    ],
+    "weather_relief_rules": {
+      "precip_prob_pct": 40,
+      "wind_mph": 20,
+      "relief_multiplier": 0.85
+    },
+    "summer_peak_months": [
+      6,
+      7,
+      8
+    ],
+    "school_in_session_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "holidays_2025": [
+    "2025-01-01",
+    "2025-01-20",
+    "2025-02-17",
+    "2025-05-26",
+    "2025-07-04",
+    "2025-09-01",
+    "2025-11-27",
+    "2025-12-25"
+  ],
+  "waters": [
+    {
+      "water_id": "south_platte_deckers",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "roadside",
+      "access": "mixed",
+      "notes": "Popular tailwater, heavy weekend pressure",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "cheesman_canyon",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "small",
+      "access": "trail",
+      "notes": "Limited access trailheads concentrate anglers",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "eleven_mile_canyon",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "mixed",
+      "access": "roadside",
+      "notes": "Many pull-offs; busy on fair weekends",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "dream_stream",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "small",
+      "access": "roadside",
+      "notes": "Run-chasers and wind exposure; busy during runs",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "bear_creek_morrison",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "small",
+      "access": "roadside",
+      "notes": "After-work favorite near town",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "clear_creek_i70",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "mixed",
+      "access": "roadside",
+      "notes": "Very accessible; mixed user groups in summer",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "south_boulder_creek_gross",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "small",
+      "access": "trail",
+      "notes": "Flows/release dependent; popular on weekends",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "boulder_creek",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "mixed",
+      "access": "roadside",
+      "notes": "Urban access; heavy after-work pressure",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "st_vrain_lyons",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "small",
+      "access": "roadside",
+      "notes": "Multiple forks; popular on weekends",
+      "weekday_profile": {
+        "mon": 0.9,
+        "tue": 0.9,
+        "wed": 0.95,
+        "thu": 1.0,
+        "fri": 1.1,
+        "sat": 1.5,
+        "sun": 1.3
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "big_thompson_olympus",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "mixed",
+      "access": "roadside",
+      "notes": "Canyon roadside access and tourists",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "blue_river_silverthorne",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "mixed",
+      "access": "roadside",
+      "notes": "Downtown outlet; shopped area adds crowds",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "williams_fork_parshall",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "small",
+      "access": "trail",
+      "notes": "Moderate hiking keeps pressure lower",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "eleven_mile_reservoir",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "large",
+      "access": "boat",
+      "notes": "Boat ramps concentrate users; wind limits boats",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "spinney_reservoir",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "large",
+      "access": "boat",
+      "notes": "Boating regs; popular with stillwater anglers",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "antero_reservoir",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "large",
+      "access": "boat",
+      "notes": "Shallow easy access; windy days reduce pressure",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "colorado_river_pumphouse",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "mixed",
+      "access": "boat",
+      "notes": "Boat ramps concentrate traffic; rafters in summer.",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "colorado_river_glenwood",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "large",
+      "access": "boat",
+      "notes": "Popular guides/boats; town access increases use.",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "eagle_river_edwards",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "mixed",
+      "access": "mixed",
+      "notes": "Roadside + town access; busy during caddis/PMD.",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "roaring_fork_midvalley",
+      "baseline": {
+        "label": "medium",
+        "index": 0.55
+      },
+      "parking": "mixed",
+      "access": "boat",
+      "notes": "Large river; drift traffic; busy during drakes.",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    },
+    {
+      "water_id": "fryingpan_tailwater",
+      "baseline": {
+        "label": "high",
+        "index": 0.75
+      },
+      "parking": "small",
+      "access": "trail",
+      "notes": "Iconic tailwater; crowded near famous pools.",
+      "weekday_profile": {
+        "mon": 0.85,
+        "tue": 0.85,
+        "wed": 0.9,
+        "thu": 0.95,
+        "fri": 1.05,
+        "sat": 1.4,
+        "sun": 1.25
+      },
+      "season_profile": {
+        "jan": 0.6,
+        "feb": 0.6,
+        "mar": 0.8,
+        "apr": 0.9,
+        "may": 1.0,
+        "jun": 1.2,
+        "jul": 1.3,
+        "aug": 1.2,
+        "sep": 1.0,
+        "oct": 0.9,
+        "nov": 0.7,
+        "dec": 0.6
+      }
+    }
+  ]
+}

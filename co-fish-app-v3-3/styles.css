@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#0b1727;color:#f3f6fb}
+header{padding:12px 16px;background:#0b3d91;border-bottom:1px solid #0a2f6d}
+h1{margin:0;font-size:20px}
+.sub{opacity:.9;font-size:13px}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:#0b1727;position:sticky;top:0;z-index:10;border-bottom:1px solid #0a2f6d}
+.controls label{font-size:14px}
+.controls input{margin-left:6px;padding:6px;border-radius:6px;border:1px solid #294d86;background:#0e2242;color:#f3f6fb;width:90px}
+.controls button{padding:8px 12px;background:#3ba16d;border:none;border-radius:8px;color:#041b0f;font-weight:600;cursor:pointer}
+#map{height:45vh;width:100%}
+.cards,.bestday{padding:10px 16px}
+.cards h2,.bestday h2{margin:10px 0 6px 0;font-size:18px}
+.card{background:#0e2242;border:1px solid #18345f;border-radius:12px;padding:12px;margin:10px 0}
+.card h3{margin:0 0 6px 0}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#233f73;border:1px solid #3963ad;color:#dbe8ff;font-size:12px;margin-right:6px}
+.stat{font-size:14px;margin:6px 0}
+.btns a{display:inline-block;margin-right:8px;margin-top:6px;padding:6px 10px;border-radius:8px;background:#16315d;border:1px solid #264f93;color:#e1edff;text-decoration:none;font-size:13px}
+.rank{font-weight:700}
+footer{padding:16px;text-align:center;opacity:.8}
+.leaflet-container{background:#0b1727}
+.weather{font-size:13px;opacity:.95}
+.icon{font-style:normal;margin-right:6px}
+.legend{position:absolute;right:10px;top:70px;background:#0e2242;border:1px solid #18345f;border-radius:10px;padding:8px 10px;font-size:12px}
+.score{font-size:22px;font-weight:800}
+
+.species{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.species .group{display:flex;gap:8px;flex-wrap:wrap;max-height:76px;overflow:auto;padding:6px;border:1px solid #294d86;border-radius:8px;background:#0e2242}
+.species label{font-size:13px;display:flex;gap:6px;align-items:center;padding:2px 6px;border:1px solid #18345f;border-radius:8px;background:#0f1e39}

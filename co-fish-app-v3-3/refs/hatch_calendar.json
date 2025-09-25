@@ -1,0 +1,1197 @@
+{
+  "generated_at": "2025-09-25T04:21:00.342145Z",
+  "calendar": [
+    {
+      "basin_id": "south_platte_tailwaters",
+      "name": "South Platte Tailwaters (Deckers, Cheesman, Eleven Mile, Dream Stream)",
+      "covers_waters": [
+        "south_platte_deckers",
+        "cheesman_canyon",
+        "eleven_mile_canyon",
+        "dream_stream"
+      ],
+      "months": {
+        "jan": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "Black Beauty #20\u201324",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "notes": "Mid-day windows; sunny days help."
+        },
+        "feb": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Top Secret Midge #20\u201322",
+            "Zebra Midge #20\u201322"
+          ],
+          "notes": "Low/clear\u2014stealthy presentations."
+        },
+        "mar": {
+          "insects": [
+            "Midges",
+            "BWOs"
+          ],
+          "fly_suggestions": [
+            "RS2 #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "Barr\u2019s BWO Emerger #18\u201320"
+          ],
+          "notes": "Clouds trigger BWOs."
+        },
+        "apr": {
+          "insects": [
+            "BWOs",
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Sparkle Dun BWO #18\u201320",
+            "WD-40 #18\u201322"
+          ],
+          "notes": "Baetis emergences build."
+        },
+        "may": {
+          "insects": [
+            "Caddis (lower)",
+            "PMDs (late)",
+            "BWOs hi-elev"
+          ],
+          "fly_suggestions": [
+            "Elk Hair Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318"
+          ],
+          "notes": "Variable with releases."
+        },
+        "jun": {
+          "insects": [
+            "Caddis",
+            "PMDs",
+            "Terrestrials (start)"
+          ],
+          "fly_suggestions": [
+            "X-Caddis #14\u201316",
+            "Hopper + Perdigon #10/18\u201320"
+          ],
+          "notes": "Hopper-dropper plays in riffles."
+        },
+        "jul": {
+          "insects": [
+            "PMDs",
+            "Caddis",
+            "Terrestrials"
+          ],
+          "fly_suggestions": [
+            "Amy\u2019s Ant/Chubby #10\u201312",
+            "Ant/Beetle #14\u201316"
+          ],
+          "notes": "Sight fish banks/meadows."
+        },
+        "aug": {
+          "insects": [
+            "Terrestrials",
+            "Tricos (some)",
+            "Caddis (evening)"
+          ],
+          "fly_suggestions": [
+            "Trico Spinner #20\u201322",
+            "Hopper-dropper"
+          ],
+          "notes": "Wind dictates windows."
+        },
+        "sep": {
+          "insects": [
+            "BWOs (early)",
+            "Terrestrials (fade)"
+          ],
+          "fly_suggestions": [
+            "BWO Sparkle Dun #18\u201320",
+            "RS2 #20"
+          ],
+          "notes": "Cooler days \u2192 Baetis."
+        },
+        "oct": {
+          "insects": [
+            "BWOs",
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Barr Emerger #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Small streamer #6\u20138"
+          ],
+          "notes": "Great on overcast."
+        },
+        "nov": {
+          "insects": [
+            "Midges",
+            "BWOs (early)"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "Chocolate Foam Wing #20\u201322"
+          ],
+          "notes": "Short but consistent windows."
+        },
+        "dec": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Black Beauty #20\u201324",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "notes": "Slow, deep seams."
+        }
+      }
+    },
+    {
+      "basin_id": "front_range_freestones",
+      "name": "Front Range Freestones (Bear, Clear, South/Boulder, St. Vrain)",
+      "covers_waters": [
+        "bear_creek_morrison",
+        "clear_creek_i70",
+        "south_boulder_creek_gross",
+        "boulder_creek",
+        "st_vrain_lyons"
+      ],
+      "months": {
+        "jan": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Zebra Midge #20\u201322"
+          ],
+          "notes": "Fish sunlit pockets mid-day."
+        },
+        "feb": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "WD-40 #20\u201322",
+            "Griffith\u2019s Gnat #20\u201322"
+          ],
+          "notes": ""
+        },
+        "mar": {
+          "insects": [
+            "Midges",
+            "BWOs"
+          ],
+          "fly_suggestions": [
+            "RS2 #18\u201320",
+            "JuJu Baetis #18\u201320"
+          ],
+          "notes": "Early Baetis on cloudy days."
+        },
+        "apr": {
+          "insects": [
+            "BWOs",
+            "Caddis (late)"
+          ],
+          "fly_suggestions": [
+            "Sparkle Dun #18\u201320",
+            "Elk Hair Caddis #14\u201316"
+          ],
+          "notes": "Watch for clarity swings."
+        },
+        "may": {
+          "insects": [
+            "Caddis",
+            "Stoneflies (some)"
+          ],
+          "fly_suggestions": [
+            "X-Caddis #14\u201316",
+            "Pats Rubber Legs #6\u201310"
+          ],
+          "notes": "Runoff ramps\u2014edge water."
+        },
+        "jun": {
+          "insects": [
+            "Caddis",
+            "Stoneflies",
+            "PMDs"
+          ],
+          "fly_suggestions": [
+            "Elk Hair Caddis #14\u201316",
+            "Perdigon #16\u201318",
+            "Hopper-dropper"
+          ],
+          "notes": "Prime pocket-water month."
+        },
+        "jul": {
+          "insects": [
+            "Caddis",
+            "PMDs",
+            "Terrestrials"
+          ],
+          "fly_suggestions": [
+            "Hopper (Morrish/Amy\u2019s) #10\u201312",
+            "Ant/Beetle #14\u201316"
+          ],
+          "notes": "Dry-dropper all day."
+        },
+        "aug": {
+          "insects": [
+            "Terrestrials",
+            "Caddis (evening)"
+          ],
+          "fly_suggestions": [
+            "Hopper-dropper",
+            "Parachute Adams #14\u201318"
+          ],
+          "notes": "Target shade & seams."
+        },
+        "sep": {
+          "insects": [
+            "BWOs",
+            "Terrestrials (fade)"
+          ],
+          "fly_suggestions": [
+            "BWO dry/emerger #18\u201320"
+          ],
+          "notes": "Cool nights help flows/clarity."
+        },
+        "oct": {
+          "insects": [
+            "BWOs"
+          ],
+          "fly_suggestions": [
+            "Barr Emerger #18\u201320",
+            "Thin Mint #6\u20138"
+          ],
+          "notes": "Great streamer windows."
+        },
+        "nov": {
+          "insects": [
+            "Midges",
+            "BWOs (early)"
+          ],
+          "fly_suggestions": [
+            "Zebra Midge #20\u201322",
+            "RS2 #20"
+          ],
+          "notes": ""
+        },
+        "dec": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "WD-40 #20\u201322"
+          ],
+          "notes": "Focus slower winter water."
+        }
+      }
+    },
+    {
+      "basin_id": "upper_colorado_mix",
+      "name": "Upper Colorado Mix (Blue Tailwater, Williams Fork Freestone)",
+      "covers_waters": [
+        "blue_river_silverthorne",
+        "williams_fork_parshall"
+      ],
+      "months": {
+        "jan": {
+          "insects": [
+            "Midges",
+            "(Blue) Mysis"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "Mysis Shrimp #14\u201318"
+          ],
+          "notes": "Town tailwater mysis after spikes."
+        },
+        "feb": {
+          "insects": [
+            "Midges",
+            "(Blue) Mysis"
+          ],
+          "fly_suggestions": [
+            "Top Secret Midge #20\u201322",
+            "Mysis #14\u201318"
+          ],
+          "notes": ""
+        },
+        "mar": {
+          "insects": [
+            "Midges",
+            "BWOs",
+            "(Blue) Mysis"
+          ],
+          "fly_suggestions": [
+            "RS2 #18\u201322",
+            "JuJu Baetis #18\u201320",
+            "Mysis #14\u201318"
+          ],
+          "notes": "BWO starts sunny/clouds."
+        },
+        "apr": {
+          "insects": [
+            "BWOs",
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Sparkle Dun #18\u201320",
+            "WD-40 #18\u201322"
+          ],
+          "notes": ""
+        },
+        "may": {
+          "insects": [
+            "Caddis (lower)",
+            "BWOs/PMDs (late)",
+            "(Blue) Mysis on pulses"
+          ],
+          "fly_suggestions": [
+            "Elk Hair Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318",
+            "Mysis #14\u201318"
+          ],
+          "notes": "Watch release schedules."
+        },
+        "jun": {
+          "insects": [
+            "Caddis",
+            "PMDs",
+            "Terrestrials"
+          ],
+          "fly_suggestions": [
+            "X-Caddis #14\u201316",
+            "Hopper + Perdigon #10/18\u201320"
+          ],
+          "notes": ""
+        },
+        "jul": {
+          "insects": [
+            "PMDs",
+            "Caddis",
+            "Terrestrials"
+          ],
+          "fly_suggestions": [
+            "Amy\u2019s Ant/Chubby #10\u201312",
+            "Ant/Beetle #14\u201316"
+          ],
+          "notes": ""
+        },
+        "aug": {
+          "insects": [
+            "Terrestrials",
+            "Tricos (some)"
+          ],
+          "fly_suggestions": [
+            "Trico Spinner #20\u201322",
+            "Hopper-dropper"
+          ],
+          "notes": ""
+        },
+        "sep": {
+          "insects": [
+            "BWOs",
+            "Terrestrials (fade)"
+          ],
+          "fly_suggestions": [
+            "BWO Sparkle Dun #18\u201320",
+            "RS2 #20"
+          ],
+          "notes": ""
+        },
+        "oct": {
+          "insects": [
+            "BWOs",
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Barr Emerger #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Small streamer #6\u20138"
+          ],
+          "notes": ""
+        },
+        "nov": {
+          "insects": [
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "Chocolate Foam Wing #20\u201322"
+          ],
+          "notes": ""
+        },
+        "dec": {
+          "insects": [
+            "Midges",
+            "(Blue) Mysis"
+          ],
+          "fly_suggestions": [
+            "Black Beauty #20\u201324",
+            "Mysis #14\u201318"
+          ],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "basin_id": "south_park_stillwaters",
+      "name": "South Park Stillwaters (Spinney, Eleven Mile, Antero)",
+      "covers_waters": [
+        "spinney_reservoir",
+        "eleven_mile_reservoir",
+        "antero_reservoir"
+      ],
+      "months": {
+        "jan": {
+          "insects": [
+            "Chironomids (ice)",
+            "Scuds"
+          ],
+          "fly_suggestions": [
+            "Chromie #12\u201316",
+            "Balanced Leech #8\u201312"
+          ],
+          "notes": "Ice conditions vary."
+        },
+        "feb": {
+          "insects": [
+            "Chironomids",
+            "Scuds"
+          ],
+          "fly_suggestions": [
+            "Ice Cream Cone #12\u201316",
+            "Balanced Leech #8\u201312"
+          ],
+          "notes": ""
+        },
+        "mar": {
+          "insects": [
+            "Leeches",
+            "Chironomids"
+          ],
+          "fly_suggestions": [
+            "Balanced Leech #8\u201312",
+            "Chromie #12\u201316"
+          ],
+          "notes": "Ice-off windows can be hot."
+        },
+        "apr": {
+          "insects": [
+            "Chironomids",
+            "Leeches",
+            "Scuds"
+          ],
+          "fly_suggestions": [
+            "Chromie #12\u201316",
+            "Scud (olive) #12\u201316"
+          ],
+          "notes": ""
+        },
+        "may": {
+          "insects": [
+            "Chironomids",
+            "Damsels",
+            "Leeches"
+          ],
+          "fly_suggestions": [
+            "Damsel Nymph #10\u201314",
+            "Balanced Leech #8\u201312"
+          ],
+          "notes": "Prime stillwater month."
+        },
+        "jun": {
+          "insects": [
+            "Damsels",
+            "Callibaetis",
+            "Chironomids"
+          ],
+          "fly_suggestions": [
+            "Callibaetis Dun #14\u201316",
+            "Damsel Nymph #10\u201314"
+          ],
+          "notes": "Weed lines come alive."
+        },
+        "jul": {
+          "insects": [
+            "Callibaetis",
+            "Leeches"
+          ],
+          "fly_suggestions": [
+            "Callibaetis Cripple #14\u201316",
+            "Woolly Bugger #6\u201310"
+          ],
+          "notes": "Wind lanes & drop-offs."
+        },
+        "aug": {
+          "insects": [
+            "Callibaetis",
+            "Leeches",
+            "Chironomids (deeper)"
+          ],
+          "fly_suggestions": [
+            "Balanced Leech #8\u201312",
+            "Chromie #12\u201316"
+          ],
+          "notes": ""
+        },
+        "sep": {
+          "insects": [
+            "Leeches",
+            "Scuds",
+            "Callibaetis (late)"
+          ],
+          "fly_suggestions": [
+            "Balanced Leech #8\u201312",
+            "Scud #12\u201316"
+          ],
+          "notes": "Cooling water = strong bite."
+        },
+        "oct": {
+          "insects": [
+            "Leeches",
+            "Scuds"
+          ],
+          "fly_suggestions": [
+            "Woolly Bugger #6\u201310",
+            "Balanced Leech #8\u201312"
+          ],
+          "notes": "Big fish cruise shoals."
+        },
+        "nov": {
+          "insects": [
+            "Leeches",
+            "Chironomids (late)"
+          ],
+          "fly_suggestions": [
+            "Balanced Leech #8\u201312",
+            "Chromie #12\u201316"
+          ],
+          "notes": ""
+        },
+        "dec": {
+          "insects": [
+            "Chironomids (ice)",
+            "Scuds"
+          ],
+          "fly_suggestions": [
+            "Ice Cream Cone #12\u201316",
+            "Balanced Leech #8\u201312"
+          ],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "basin_id": "roaring_fork_pan",
+      "name": "Roaring Fork & Fryingpan",
+      "covers_waters": [
+        "roaring_fork_midvalley",
+        "fryingpan_tailwater",
+        "colorado_river_glenwood"
+      ],
+      "months": {
+        "jan": {
+          "insects": [
+            "Midges",
+            "(Pan) Mysis"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "Mysis #14\u201318"
+          ],
+          "notes": "Mid-day midge windows."
+        },
+        "feb": {
+          "insects": [
+            "Midges",
+            "(Pan) Mysis"
+          ],
+          "fly_suggestions": [
+            "Top Secret Midge #20\u201322",
+            "Mysis #14\u201318"
+          ],
+          "notes": ""
+        },
+        "mar": {
+          "insects": [
+            "Midges",
+            "BWOs"
+          ],
+          "fly_suggestions": [
+            "RS2 #18\u201322",
+            "JuJu Baetis #18\u201320"
+          ],
+          "notes": "Clouds ignite Baetis."
+        },
+        "apr": {
+          "insects": [
+            "BWOs",
+            "Caddis (lower)"
+          ],
+          "fly_suggestions": [
+            "Sparkle Dun #18\u201320",
+            "Elk Hair Caddis #14\u201316"
+          ],
+          "notes": ""
+        },
+        "may": {
+          "insects": [
+            "Caddis",
+            "PMDs (late)"
+          ],
+          "fly_suggestions": [
+            "X-Caddis #14\u201316",
+            "PMD Sparkle Dun #16\u201318"
+          ],
+          "notes": ""
+        },
+        "jun": {
+          "insects": [
+            "Caddis",
+            "PMDs",
+            "Green Drakes (late Jun/Jul)"
+          ],
+          "fly_suggestions": [
+            "Green Drake #10\u201312",
+            "PMD #16\u201318"
+          ],
+          "notes": ""
+        },
+        "jul": {
+          "insects": [
+            "Green Drakes",
+            "PMDs",
+            "Caddis",
+            "Terrestrials"
+          ],
+          "fly_suggestions": [
+            "Green Drake #10\u201312",
+            "Hopper #10\u201312"
+          ],
+          "notes": ""
+        },
+        "aug": {
+          "insects": [
+            "PMDs",
+            "Caddis",
+            "Terrestrials",
+            "Tricos (some)"
+          ],
+          "fly_suggestions": [
+            "Trico Spinner #20\u201322",
+            "Hopper-dropper"
+          ],
+          "notes": ""
+        },
+        "sep": {
+          "insects": [
+            "BWOs",
+            "Terrestrials (fade)"
+          ],
+          "fly_suggestions": [
+            "BWO #18\u201320",
+            "Ant/Beetle #14\u201316"
+          ],
+          "notes": ""
+        },
+        "oct": {
+          "insects": [
+            "BWOs",
+            "Midges"
+          ],
+          "fly_suggestions": [
+            "BWO #18\u201320",
+            "Zebra Midge #20\u201322",
+            "Streamer #4\u20136"
+          ],
+          "notes": ""
+        },
+        "nov": {
+          "insects": [
+            "Midges",
+            "BWOs (early)"
+          ],
+          "fly_suggestions": [
+            "Mercury Midge #20\u201324",
+            "RS2 #20"
+          ],
+          "notes": ""
+        },
+        "dec": {
+          "insects": [
+            "Midges",
+            "(Pan) Mysis"
+          ],
+          "fly_suggestions": [
+            "Black Beauty #20\u201324",
+            "Mysis #14\u201318"
+          ],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "basin_id":"arkansas_basin",
+      "name":"Arkansas River (Upper/BSC)",
+      "covers_waters":["ark_bsc_cotopaxi","ark_bsc_texas_creek","ark_salida_rincon","deweese_reservoir"],
+      "months":{
+        "jan":{"insects":["Midges"],"fly_suggestions":["Zebra Midge #20–22","WD-40 #20–22"],"notes":"Sunny mid-day windows."},
+        "feb":{"insects":["Midges"],"fly_suggestions":["Black Beauty #20–24"],"notes":""},
+        "mar":{"insects":["Midges","BWOs"],"fly_suggestions":["RS2 #18–22","JuJu Baetis #18–20"],"notes":"Spring baetis on clouds."},
+        "apr":{"insects":["BWOs","Caddis (late)"],"fly_suggestions":["Sparkle Dun #18–20","X-Caddis #14–16"],"notes":""},
+        "may":{"insects":["Mother’s Day Caddis (lower)","PMDs (late)"],"fly_suggestions":["Elk Hair Caddis #14–16","PMD #16–18"],"notes":""},
+        "jun":{"insects":["Caddis","PMDs","Stoneflies"],"fly_suggestions":["Pat's #6–10","PMD #16–18"],"notes":""},
+        "jul":{"insects":["PMDs","Caddis","Terrestrials"],"fly_suggestions":["Hopper #10–12","Ant/Beetle #14–16"],"notes":""},
+        "aug":{"insects":["Terrestrials","Tricos (lower)"],"fly_suggestions":["Hopper-dropper","Trico Spinner #20–22"],"notes":""},
+        "sep":{"insects":["BWOs","Terrestrials (fade)"],"fly_suggestions":["BWO #18–20","RS2 #20"],"notes":""},
+        "oct":{"insects":["BWOs","Midges"],"fly_suggestions":["Barr Emerger #18–20","Zebra Midge #20–22","Thin Mint #6–8"],"notes":""},
+        "nov":{"insects":["Midges"],"fly_suggestions":["Mercury Midge #20–24","RS2 #20"],"notes":""},
+        "dec":{"insects":["Midges"],"fly_suggestions":["Black Beauty #20–24"],"notes":""}
+      }
+    },
+    {
+      "calendar": [
+        {
+          "basin_id": "poudre_basin",
+          "name": "Cache la Poudre Basin",
+          "covers_waters": [
+            "poudre_lower_canyon",
+            "poudre_upper",
+            "joe_wright_creek",
+            "joe_wright_reservoir",
+            "horsetooth_reservoir",
+            "red_feather_parvin",
+            "red_feather_dowdy",
+            "red_feather_west",
+            "red_feather_east"
+          ],
+          "months": {
+            "jan": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Zebra Midge #20\u201322",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "notes": "Short mid-day windows."
+            },
+            "feb": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "WD-40 #20\u201322",
+                "Black Beauty #20\u201324"
+              ],
+              "notes": ""
+            },
+            "mar": {
+              "insects": [
+                "Midges",
+                "BWOs"
+              ],
+              "fly_suggestions": [
+                "RS2 #18\u201322",
+                "JuJu Baetis #18\u201320"
+              ],
+              "notes": "Overcast = Baetis."
+            },
+            "apr": {
+              "insects": [
+                "BWOs",
+                "Caddis (late lower)"
+              ],
+              "fly_suggestions": [
+                "Sparkle Dun #18\u201320",
+                "Elk Hair Caddis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "may": {
+              "insects": [
+                "Caddis",
+                "PMDs (late)",
+                "Stoneflies (upper)"
+              ],
+              "fly_suggestions": [
+                "X-Caddis #14\u201316",
+                "Pat\u2019s #6\u201310"
+              ],
+              "notes": ""
+            },
+            "jun": {
+              "insects": [
+                "Caddis",
+                "PMDs",
+                "Stoneflies",
+                "Terrestrials (start)"
+              ],
+              "fly_suggestions": [
+                "Hopper + Perdigon",
+                "Caddis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "jul": {
+              "insects": [
+                "PMDs",
+                "Caddis",
+                "Terrestrials",
+                "Drakes (upper pockets)"
+              ],
+              "fly_suggestions": [
+                "Hopper #10\u201312",
+                "Green Drake #10\u201312"
+              ],
+              "notes": ""
+            },
+            "aug": {
+              "insects": [
+                "Terrestrials",
+                "Caddis (evening)",
+                "Tricos (some)"
+              ],
+              "fly_suggestions": [
+                "Hopper-dropper",
+                "Trico Spinner #20\u201322"
+              ],
+              "notes": ""
+            },
+            "sep": {
+              "insects": [
+                "BWOs",
+                "Terrestrials (fade)"
+              ],
+              "fly_suggestions": [
+                "BWO #18\u201320",
+                "RS2 #20"
+              ],
+              "notes": ""
+            },
+            "oct": {
+              "insects": [
+                "BWOs",
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Barr Emerger #18\u201320",
+                "Zebra Midge #20\u201322",
+                "Thin Mint #6\u20138"
+              ],
+              "notes": ""
+            },
+            "nov": {
+              "insects": [
+                "Midges",
+                "BWOs (early)"
+              ],
+              "fly_suggestions": [
+                "Mercury Midge #20\u201324",
+                "RS2 #20"
+              ],
+              "notes": ""
+            },
+            "dec": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Black Beauty #20\u201324"
+              ],
+              "notes": ""
+            }
+          }
+        },
+        {
+          "basin_id": "big_thompson_basin",
+          "name": "Big Thompson Basin",
+          "covers_waters": [
+            "big_thompson_olympus",
+            "upper_big_thompson",
+            "rmnp_moraine_park"
+          ],
+          "months": {
+            "jan": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Zebra Midge #20\u201322"
+              ],
+              "notes": "Tailwater mid-day better."
+            },
+            "feb": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "WD-40 #20\u201322",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "notes": ""
+            },
+            "mar": {
+              "insects": [
+                "Midges",
+                "BWOs"
+              ],
+              "fly_suggestions": [
+                "RS2 #18\u201322",
+                "JuJu Baetis #18\u201320"
+              ],
+              "notes": ""
+            },
+            "apr": {
+              "insects": [
+                "BWOs",
+                "Caddis (late lower)"
+              ],
+              "fly_suggestions": [
+                "Sparkle Dun #18\u201320",
+                "Elk Hair Caddis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "may": {
+              "insects": [
+                "Caddis",
+                "PMDs (late)"
+              ],
+              "fly_suggestions": [
+                "X-Caddis #14\u201316",
+                "PMD #16\u201318"
+              ],
+              "notes": ""
+            },
+            "jun": {
+              "insects": [
+                "Caddis",
+                "PMDs",
+                "Terrestrials (start)"
+              ],
+              "fly_suggestions": [
+                "Hopper + Perdigon",
+                "Caddis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "jul": {
+              "insects": [
+                "PMDs",
+                "Caddis",
+                "Terrestrials"
+              ],
+              "fly_suggestions": [
+                "Hopper #10\u201312",
+                "Ant/Beetle #14\u201316"
+              ],
+              "notes": ""
+            },
+            "aug": {
+              "insects": [
+                "Terrestrials",
+                "Tricos (some)"
+              ],
+              "fly_suggestions": [
+                "Hopper-dropper",
+                "Trico Spinner #20\u201322"
+              ],
+              "notes": ""
+            },
+            "sep": {
+              "insects": [
+                "BWOs",
+                "Terrestrials (fade)"
+              ],
+              "fly_suggestions": [
+                "BWO #18\u201320",
+                "RS2 #20"
+              ],
+              "notes": ""
+            },
+            "oct": {
+              "insects": [
+                "BWOs",
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Barr Emerger #18\u201320",
+                "Zebra Midge #20\u201322",
+                "Thin Mint #6\u20138"
+              ],
+              "notes": ""
+            },
+            "nov": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Mercury Midge #20\u201324",
+                "RS2 #20"
+              ],
+              "notes": ""
+            },
+            "dec": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Black Beauty #20\u201324"
+              ],
+              "notes": ""
+            }
+          }
+        },
+        {
+          "basin_id": "rmnp",
+          "name": "Rocky Mountain National Park",
+          "covers_waters": [
+            "rmnp_moraine_park",
+            "rmnp_glacier_creek",
+            "rmnp_fall_river",
+            "rmnp_high_lakes"
+          ],
+          "months": {
+            "jan": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "notes": "Mostly dormant; short sunny pockets."
+            },
+            "feb": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Black Beauty #20\u201324"
+              ],
+              "notes": ""
+            },
+            "mar": {
+              "insects": [
+                "Midges",
+                "BWOs (late)"
+              ],
+              "fly_suggestions": [
+                "RS2 #20\u201322"
+              ],
+              "notes": ""
+            },
+            "apr": {
+              "insects": [
+                "Midges",
+                "BWOs (late)"
+              ],
+              "fly_suggestions": [
+                "Sparkle Dun #18\u201320"
+              ],
+              "notes": ""
+            },
+            "may": {
+              "insects": [
+                "Caddis (late)",
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Elk Hair Caddis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "jun": {
+              "insects": [
+                "Caddis",
+                "PMDs",
+                "Green Drakes (late)",
+                "Terrestrials (start)"
+              ],
+              "fly_suggestions": [
+                "Green Drake #10\u201312",
+                "PMD #16\u201318",
+                "Ant/Beetle #14\u201316"
+              ],
+              "notes": ""
+            },
+            "jul": {
+              "insects": [
+                "Green Drakes",
+                "PMDs",
+                "Caddis",
+                "Terrestrials",
+                "Callibaetis (lakes)"
+              ],
+              "fly_suggestions": [
+                "Drake #10\u201312",
+                "Hopper #10\u201312",
+                "Callibaetis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "aug": {
+              "insects": [
+                "PMDs",
+                "Caddis",
+                "Terrestrials",
+                "Callibaetis (lakes)"
+              ],
+              "fly_suggestions": [
+                "Hopper/Ant/Beetle",
+                "Callibaetis #14\u201316"
+              ],
+              "notes": ""
+            },
+            "sep": {
+              "insects": [
+                "BWOs",
+                "Midges",
+                "Terrestrials (fade)"
+              ],
+              "fly_suggestions": [
+                "BWO #18\u201320",
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "notes": ""
+            },
+            "oct": {
+              "insects": [
+                "BWOs",
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "RS2 #20",
+                "Zebra Midge #20\u201322"
+              ],
+              "notes": ""
+            },
+            "nov": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Black Beauty #20\u201324"
+              ],
+              "notes": ""
+            },
+            "dec": {
+              "insects": [
+                "Midges"
+              ],
+              "fly_suggestions": [
+                "Griffith\u2019s Gnat #20\u201322"
+              ],
+              "notes": ""
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

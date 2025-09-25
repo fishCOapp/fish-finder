@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Blue Quill Angler",
+    "city": "Evergreen",
+    "reports": [
+      {
+        "label": "Report Hub",
+        "url": "https://bluequillangler.com/pages/river-report-hub"
+      },
+      {
+        "label": "Pat Dorsey Rivers",
+        "url": "https://www.patdorseyflyfishing.com/rivers/"
+      }
+    ]
+  },
+  {
+    "name": "Cutthroat Anglers",
+    "city": "Silverthorne",
+    "reports": [
+      {
+        "label": "Blue River Silverthorne",
+        "url": "https://fishcolorado.com/pages/blue-river-silverthorne"
+      },
+      {
+        "label": "Reports Index",
+        "url": "https://fishcolorado.com/pages/blue-river-reports"
+      }
+    ]
+  },
+  {
+    "name": "Vail Valley Anglers",
+    "city": "Edwards",
+    "reports": [
+      {
+        "label": "Fishing Conditions",
+        "url": "https://www.vailvalleyanglers.com/fishing-conditions"
+      },
+      {
+        "label": "Colorado River Report",
+        "url": "https://www.vailvalleyanglers.com/colorado-river-fly-fishing-report"
+      }
+    ]
+  },
+  {
+    "name": "Royal Gorge Anglers",
+    "city": "Canon City",
+    "reports": [
+      {
+        "label": "Arkansas River Report",
+        "url": "https://www.royalgorgeanglers.com/fishing-reports/arkansas-river-freestone-report/"
+      },
+      {
+        "label": "All Reports",
+        "url": "https://www.royalgorgeanglers.com/fishing-reports/"
+      }
+    ]
+  },
+  {
+    "name": "ArkAnglers",
+    "city": "Salida/Buena Vista",
+    "reports": [
+      {
+        "label": "Fishing Conditions",
+        "url": "https://arkanglers.com/fishing-conditions/"
+      }
+    ]
+  },
+  {
+    "name": "Angler's Covey",
+    "city": "Colorado Springs",
+    "reports": [
+      {
+        "label": "Fishing Reports",
+        "url": "https://anglerscovey.com/fishing-reports/"
+      }
+    ]
+  },
+  {
+    "name": "Golden Fly Shop",
+    "city": "Golden",
+    "reports": [
+      {
+        "label": "Fishing Reports",
+        "url": "https://www.goldenflyshop.com/pages/fishing-reports"
+      }
+    ]
+  },
+  {
+    "name": "Rocky Mountain Anglers",
+    "city": "Boulder",
+    "reports": [
+      {
+        "label": "Colorado River Report",
+        "url": "https://rockymtanglers.com/river-reports/colorado-river-2/"
+      }
+    ]
+  },
+  {
+    "name": "Taylor Creek Fly Shop",
+    "city": "Basalt",
+    "reports": [
+      {
+        "label": "River Reports",
+        "url": "https://taylorcreek.com/pages/river-reports"
+      },
+      {
+        "label": "Fryingpan Reports",
+        "url": "https://taylorcreek.com/blogs/fryingpan-river-report"
+      }
+    ]
+  },
+  {
+    "name": "Frying Pan Anglers",
+    "city": "Basalt",
+    "reports": [
+      {
+        "label": "River Report Index",
+        "url": "https://www.fryingpananglers.com/river-report-1"
+      }
+    ]
+  },
+  {
+    "name": "Steamboat Flyfisher",
+    "city": "Steamboat Springs",
+    "reports": [
+      {
+        "label": "Reports",
+        "url": "https://steamboatflyfisher.com/reports/"
+      }
+    ]
+  },
+  {
+    "name": "Kirk's Flyshop",
+    "city": "Estes Park",
+    "reports": [
+      {
+        "label": "Big Thompson Report",
+        "url": "https://www.kirksflyshop.com/fishing-report/"
+      }
+    ]
+  },
+  {
+    "name": "St. Peter's Fly Shop",
+    "city": "Fort Collins",
+    "reports": [
+      {
+        "label": "Fishing Reports",
+        "url": "https://stpetes.com/pages/fishing-reports-fort-collins-colorado"
+      },
+      {
+        "label": "Poudre Report",
+        "url": "https://stpetes.com/pages/poudre-river-fishing-report-fort-collins-fly-fishing"
+      }
+    ]
+  },
+  {
+    "name": "11 Mile Sports",
+    "city": "Lake George",
+    "reports": [
+      {
+        "label": "Fishing Report",
+        "url": "https://www.11milesports.com/fishing-report"
+      }
+    ]
+  },
+  {
+    "name": "Minturn Anglers",
+    "city": "Vail/Denver",
+    "reports": [
+      {
+        "label": "Fishing Reports",
+        "url": "https://minturnanglers.com/blog/fishing-reports/"
+      }
+    ]
+  },
+  {
+    "name": "Steamboat Flyfisher (Orvis)",
+    "city": "Steamboat",
+    "reports": [
+      {
+        "label": "Orvis Yampa",
+        "url": "https://fishingreports.orvis.com/west/colorado/yampa-river"
+      }
+    ]
+  }
+]

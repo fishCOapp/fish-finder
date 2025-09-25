@@ -1,0 +1,697 @@
+[
+  {
+    "id": "deckers",
+    "group": "river",
+    "name": "South Platte \u2013 Deckers (Cheesman tailwater)",
+    "lat": 39.255,
+    "lng": -105.171,
+    "usgs": "06700000",
+    "popularity": 0.95,
+    "thresholds": {
+      "winter": {
+        "min": 80,
+        "ideal": [
+          150,
+          350
+        ]
+      },
+      "spring": {
+        "min": 100,
+        "ideal": [
+          150,
+          400
+        ]
+      },
+      "summer": {
+        "min": 120,
+        "ideal": [
+          200,
+          450
+        ]
+      },
+      "fall": {
+        "min": 90,
+        "ideal": [
+          150,
+          350
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Orvis Deckers",
+        "url": "https://fishingreports.orvis.com/west/colorado/south-platte-river"
+      },
+      {
+        "label": "Angler's Covey \u2013 Deckers",
+        "url": "https://anglerscovey.com/fishing-locations/south-platte-river-deckers/"
+      }
+    ]
+  },
+  {
+    "id": "cheesman",
+    "group": "river",
+    "name": "South Platte \u2013 Cheesman Canyon",
+    "lat": 39.283,
+    "lng": -105.261,
+    "usgs": "06700000",
+    "popularity": 0.9,
+    "thresholds": {
+      "winter": {
+        "min": 80,
+        "ideal": [
+          150,
+          300
+        ]
+      },
+      "spring": {
+        "min": 100,
+        "ideal": [
+          150,
+          350
+        ]
+      },
+      "summer": {
+        "min": 120,
+        "ideal": [
+          200,
+          400
+        ]
+      },
+      "fall": {
+        "min": 90,
+        "ideal": [
+          150,
+          350
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Orvis 11-Mile/Cheesman",
+        "url": "https://fishingreports.orvis.com/west/colorado/south-platte-river-11-mile-canyon"
+      }
+    ]
+  },
+  {
+    "id": "elevenmile_canyon",
+    "group": "river",
+    "name": "South Platte \u2013 Eleven Mile Canyon",
+    "lat": 38.937,
+    "lng": -104.997,
+    "usgs": "06696000",
+    "popularity": 0.85,
+    "thresholds": {
+      "winter": {
+        "min": 60,
+        "ideal": [
+          100,
+          250
+        ]
+      },
+      "spring": {
+        "min": 80,
+        "ideal": [
+          120,
+          300
+        ]
+      },
+      "summer": {
+        "min": 90,
+        "ideal": [
+          150,
+          350
+        ]
+      },
+      "fall": {
+        "min": 70,
+        "ideal": [
+          120,
+          300
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Orvis 11-Mile",
+        "url": "https://fishingreports.orvis.com/west/colorado/south-platte-river-11-mile-canyon"
+      }
+    ]
+  },
+  {
+    "id": "bear_creek",
+    "group": "river",
+    "name": "Bear Creek \u2013 Morrison",
+    "lat": 39.654,
+    "lng": -105.19,
+    "usgs": "06710605",
+    "popularity": 0.7,
+    "thresholds": {
+      "winter": {
+        "min": 15,
+        "ideal": [
+          25,
+          70
+        ]
+      },
+      "spring": {
+        "min": 20,
+        "ideal": [
+          30,
+          100
+        ]
+      },
+      "summer": {
+        "min": 15,
+        "ideal": [
+          30,
+          80
+        ]
+      },
+      "fall": {
+        "min": 15,
+        "ideal": [
+          25,
+          70
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Golden Fly Shop \u2013 Bear",
+        "url": "https://www.goldenflyshop.com/pages/fishing-reports"
+      }
+    ]
+  },
+  {
+    "id": "clear_creek",
+    "group": "river",
+    "name": "Clear Creek \u2013 Golden to I-70",
+    "lat": 39.755,
+    "lng": -105.221,
+    "usgs": "06719505",
+    "popularity": 0.8,
+    "thresholds": {
+      "winter": {
+        "min": 20,
+        "ideal": [
+          40,
+          150
+        ]
+      },
+      "spring": {
+        "min": 30,
+        "ideal": [
+          60,
+          200
+        ]
+      },
+      "summer": {
+        "min": 25,
+        "ideal": [
+          75,
+          250
+        ]
+      },
+      "fall": {
+        "min": 20,
+        "ideal": [
+          60,
+          200
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Golden Fly Shop \u2013 Clear",
+        "url": "https://www.goldenflyshop.com/pages/fishing-reports"
+      }
+    ]
+  },
+  {
+    "id": "south_boulder",
+    "group": "river",
+    "name": "South Boulder Creek \u2013 below Gross",
+    "lat": 39.95,
+    "lng": -105.355,
+    "usgs": "06727000",
+    "popularity": 0.6,
+    "thresholds": {
+      "winter": {
+        "min": 20,
+        "ideal": [
+          40,
+          120
+        ]
+      },
+      "spring": {
+        "min": 25,
+        "ideal": [
+          50,
+          150
+        ]
+      },
+      "summer": {
+        "min": 20,
+        "ideal": [
+          40,
+          120
+        ]
+      },
+      "fall": {
+        "min": 20,
+        "ideal": [
+          40,
+          120
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Golden Fly Shop \u2013 SoBo",
+        "url": "https://www.goldenflyshop.com/pages/fishing-reports"
+      }
+    ]
+  },
+  {
+    "id": "blue_silverthorne",
+    "group": "river",
+    "name": "Blue River \u2013 Silverthorne (below Dillon)",
+    "lat": 39.626,
+    "lng": -106.071,
+    "usgs": "09050700",
+    "popularity": 0.85,
+    "thresholds": {
+      "winter": {
+        "min": 60,
+        "ideal": [
+          80,
+          250
+        ]
+      },
+      "spring": {
+        "min": 60,
+        "ideal": [
+          80,
+          300
+        ]
+      },
+      "summer": {
+        "min": 60,
+        "ideal": [
+          80,
+          350
+        ]
+      },
+      "fall": {
+        "min": 60,
+        "ideal": [
+          80,
+          300
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Cutthroat \u2013 Blue Silverthorne",
+        "url": "https://fishcolorado.com/pages/blue-river-silverthorne"
+      },
+      {
+        "label": "Cutthroat \u2013 Reports Index",
+        "url": "https://fishcolorado.com/pages/blue-river-reports"
+      }
+    ]
+  },
+  {
+    "id": "williams_fork",
+    "group": "river",
+    "name": "Williams Fork River \u2013 Parshall",
+    "lat": 40.046,
+    "lng": -106.251,
+    "usgs": "09038500",
+    "popularity": 0.5,
+    "thresholds": {
+      "winter": {
+        "min": 40,
+        "ideal": [
+          60,
+          150
+        ]
+      },
+      "spring": {
+        "min": 50,
+        "ideal": [
+          80,
+          200
+        ]
+      },
+      "summer": {
+        "min": 50,
+        "ideal": [
+          80,
+          250
+        ]
+      },
+      "fall": {
+        "min": 40,
+        "ideal": [
+          70,
+          200
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Cutthroat \u2013 Williams Fork",
+        "url": "https://fishcolorado.com/pages/fishing-reports"
+      }
+    ]
+  },
+  {
+    "id": "colorado_pumphouse",
+    "group": "river",
+    "name": "Colorado River \u2013 Pumphouse to Radium",
+    "lat": 40.012,
+    "lng": -106.511,
+    "usgs": "09058000",
+    "popularity": 0.75,
+    "thresholds": {
+      "winter": {
+        "min": 500,
+        "ideal": [
+          700,
+          1800
+        ]
+      },
+      "spring": {
+        "min": 800,
+        "ideal": [
+          1000,
+          2500
+        ]
+      },
+      "summer": {
+        "min": 700,
+        "ideal": [
+          900,
+          2500
+        ]
+      },
+      "fall": {
+        "min": 600,
+        "ideal": [
+          800,
+          2200
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "BQA \u2013 Upper Colorado",
+        "url": "https://bluequillangler.com/pages/river-page-upper-colorado"
+      },
+      {
+        "label": "VVA \u2013 Colorado Report",
+        "url": "https://www.vailvalleyanglers.com/colorado-river-fly-fishing-report"
+      }
+    ]
+  },
+  {
+    "id": "fryingpan_upper",
+    "group": "river",
+    "name": "Fryingpan River \u2013 Upper (below Ruedi)",
+    "lat": 39.369,
+    "lng": -106.832,
+    "usgs": "09080190",
+    "popularity": 0.8,
+    "thresholds": {
+      "winter": {
+        "min": 50,
+        "ideal": [
+          70,
+          140
+        ]
+      },
+      "spring": {
+        "min": 60,
+        "ideal": [
+          80,
+          160
+        ]
+      },
+      "summer": {
+        "min": 60,
+        "ideal": [
+          90,
+          200
+        ]
+      },
+      "fall": {
+        "min": 50,
+        "ideal": [
+          80,
+          160
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Taylor Creek \u2013 Fryingpan",
+        "url": "https://taylorcreek.com/blogs/fryingpan-river-report"
+      },
+      {
+        "label": "Frying Pan Anglers",
+        "url": "https://www.fryingpananglers.com/river-report-1"
+      }
+    ]
+  },
+  {
+    "id": "yampa_town",
+    "group": "river",
+    "name": "Yampa River \u2013 Steamboat (town reach)",
+    "lat": 40.486,
+    "lng": -106.834,
+    "usgs": "09239500",
+    "popularity": 0.7,
+    "thresholds": {
+      "winter": {
+        "min": 120,
+        "ideal": [
+          150,
+          300
+        ]
+      },
+      "spring": {
+        "min": 200,
+        "ideal": [
+          300,
+          800
+        ]
+      },
+      "summer": {
+        "min": 120,
+        "ideal": [
+          150,
+          400
+        ]
+      },
+      "fall": {
+        "min": 120,
+        "ideal": [
+          150,
+          350
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Steamboat Flyfisher \u2013 Reports",
+        "url": "https://steamboatflyfisher.com/reports/"
+      },
+      {
+        "label": "Orvis \u2013 Yampa",
+        "url": "https://fishingreports.orvis.com/west/colorado/yampa-river"
+      }
+    ]
+  },
+  {
+    "id": "big_thompson",
+    "group": "river",
+    "name": "Big Thompson \u2013 below Olympus Dam",
+    "lat": 40.422,
+    "lng": -105.533,
+    "usgs": "06733000",
+    "popularity": 0.65,
+    "thresholds": {
+      "winter": {
+        "min": 40,
+        "ideal": [
+          50,
+          120
+        ]
+      },
+      "spring": {
+        "min": 50,
+        "ideal": [
+          60,
+          180
+        ]
+      },
+      "summer": {
+        "min": 45,
+        "ideal": [
+          60,
+          200
+        ]
+      },
+      "fall": {
+        "min": 40,
+        "ideal": [
+          50,
+          160
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "Kirk's \u2013 Big T",
+        "url": "https://www.kirksflyshop.com/fishing-report/"
+      }
+    ]
+  },
+  {
+    "id": "poudre_canyon",
+    "group": "river",
+    "name": "Cache la Poudre \u2013 Canyon",
+    "lat": 40.687,
+    "lng": -105.387,
+    "usgs": "06752000",
+    "popularity": 0.6,
+    "thresholds": {
+      "winter": {
+        "min": 80,
+        "ideal": [
+          100,
+          200
+        ]
+      },
+      "spring": {
+        "min": 150,
+        "ideal": [
+          250,
+          800
+        ]
+      },
+      "summer": {
+        "min": 90,
+        "ideal": [
+          120,
+          300
+        ]
+      },
+      "fall": {
+        "min": 80,
+        "ideal": [
+          100,
+          250
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "St. Peter's \u2013 Poudre",
+        "url": "https://stpetes.com/pages/poudre-river-fishing-report-fort-collins-fly-fishing"
+      }
+    ]
+  },
+  {
+    "id": "eleven_mile_res",
+    "group": "lake",
+    "name": "Eleven Mile Reservoir",
+    "lat": 38.94,
+    "lng": -105.476,
+    "usgs": null,
+    "popularity": 0.6,
+    "thresholds": {
+      "winter": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "spring": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "summer": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "fall": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "11 Mile Sports",
+        "url": "https://www.11milesports.com/fishing-report"
+      }
+    ]
+  },
+  {
+    "id": "spinney_res",
+    "group": "lake",
+    "name": "Spinney Mountain Reservoir",
+    "lat": 38.829,
+    "lng": -105.534,
+    "usgs": null,
+    "popularity": 0.65,
+    "thresholds": {
+      "winter": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "spring": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "summer": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      },
+      "fall": {
+        "min": 0,
+        "ideal": [
+          0,
+          0
+        ]
+      }
+    },
+    "reports": [
+      {
+        "label": "11 Mile Sports",
+        "url": "https://www.11milesports.com/fishing-report"
+      }
+    ]
+  }
+]
